@@ -1,0 +1,7 @@
+# Legacy multi-file assets (index.html is now 100% self-contained)
+assets/
+
+# Local credentials & env files (NEVER commit or push)
+.git-credentials-local
+.env
+.env.*
