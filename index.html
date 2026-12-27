@@ -724,22 +724,6 @@
     .cert-item span { font-size: .78rem; color: var(--mute); }
     .cert-item em { font-style: normal; font-size: .74rem; color: var(--gold); font-weight: 700; }
 
-    /* ---------- Testimonials Band ---------- */
-    .testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    .testi-card {
-      background: var(--card); border: 1px solid var(--line); border-radius: 16px;
-      padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;
-      transition: border-color .3s;
-    }
-    .testi-card:hover { border-color: var(--gold); }
-    .testi-card blockquote { font-size: .92rem; color: var(--ink); line-height: 1.7; font-style: italic; }
-    .testi-card footer {
-      margin: 0; padding: 12px 0 0; border-top: 1px solid var(--line);
-      display: block; text-align: start;
-    }
-    .testi-card b { display: block; color: var(--gold); font-size: .88rem; }
-    .testi-card span { font-size: .78rem; color: var(--mute); }
-
     /* ---------- Services ---------- */
     .office-band {
       display: grid; grid-template-columns: auto 1fr; gap: 6px 18px; align-items: center;
@@ -1038,14 +1022,6 @@
     .cs-info dl div { padding-bottom: 9px; border-bottom: 1px solid var(--line); }
     .cs-info dt { color: var(--mute); font-size: .75rem; font-weight: 700; }
     .cs-info dd { font-weight: 700; margin-top: 2px; }
-    .cs-saip {
-      padding: 12px 14px; border-radius: 12px; margin-bottom: 16px;
-      background: rgba(37, 211, 102, .1); border: 1px solid rgba(37, 211, 102, .35);
-      color: #4ade80; font-size: .82rem;
-    }
-    [data-theme="light"] .cs-saip { color: #15803d; }
-    .cs-saip b { display: block; font-size: .86rem; }
-    .cs-saip code { font-family: var(--font-mono); font-size: .78rem; }
 
     .cs-main { display: flex; flex-direction: column; gap: 26px; }
     .cs-block h2 {
@@ -1293,7 +1269,7 @@
       <div class="hero-in">
         <div class="hero-status reveal">
           <span class="dot" aria-hidden="true"></span>
-          <span data-i18n="hero_status">Open to Senior Roles (1-Month Notice) &amp; Advisory · Riyadh, Saudi Arabia</span>
+          <span data-i18n="hero_status">Backend Developer at Data Insight · Riyadh, Saudi Arabia</span>
         </div>
         <div class="eyebrow reveal" data-i18n="hero_kicker">Senior Backend Developer · PHP/Laravel · Multi-Tenant SaaS &amp; REST APIs</div>
         <h1 class="reveal"><span data-i18n="hero_name">Montasir Tajeldeen</span></h1>
@@ -1388,10 +1364,10 @@
           </div>
           <div class="exec-bot">
             <div class="exec-kv">
-              <div><span data-i18n="exec_k1">Experience</span><b data-i18n="exec_v1">9+ Years (2016–2026)</b></div>
+              <div><span data-i18n="exec_k1">Experience</span><b data-i18n="exec_v1">9+ Years (2016–Present)</b></div>
               <div><span data-i18n="exec_k2">Current Employer</span><b data-i18n="exec_v2">Data Insight (KSA)</b></div>
               <div><span data-i18n="exec_k3">Core Focus</span><b data-i18n="exec_v3">Multi-Tenant SaaS &amp; ERP</b></div>
-              <div><span data-i18n="exec_k4">Bachelor's Degree</span><b data-i18n="exec_v4">B.Sc. in MIS (2015)</b></div>
+              <div><span data-i18n="exec_k4">Education</span><b data-i18n="exec_v4">B.Sc. Business Studies (MIS), 2015</b></div>
             </div>
           </div>
         </div>
@@ -1426,15 +1402,6 @@
       </div>
     </section>
 
-    <!-- ============ CLIENT TESTIMONIALS ============ -->
-    <section id="testimonials" class="sec">
-      <div class="sec-head">
-        <div class="eyebrow reveal" data-i18n="ts_k">Verified Impact &amp; Endorsements</div>
-        <h2 class="reveal" data-i18n="ts_h">What School Leaders Say About School Interactive</h2>
-      </div>
-      <div class="testi-grid reveal" id="testiGrid"></div>
-    </section>
-
     <!-- ============ SERVICES & WORKFLOW ============ -->
     <section id="services" class="sec services">
       <div class="sec-head">
@@ -1464,7 +1431,7 @@
             <label class="search" for="q">
               <span aria-hidden="true">⌕</span>
               <span class="visually-hidden" data-i18n="hb_search_lbl">Search technical references and glossary</span>
-              <input id="q" name="q" type="search" autocorrect="off" autocapitalize="none" spellcheck="false" data-i18n-ph="hb_search" placeholder="Search: Laravel, Oracle, HyperPay, ZATCA, Multi-Tenancy...">
+              <input id="q" name="q" type="search" autocorrect="off" autocapitalize="none" spellcheck="false" data-i18n-ph="hb_search" placeholder="Search: Laravel, MySQL, Oracle, HyperPay, Multi-Tenancy...">
               <kbd>/</kbd>
             </label>
           </search>
@@ -1584,7 +1551,7 @@
         <div class="c-cards reveal">
           <a class="c-card" data-wa="hello" href="https://wa.me/966534799032" target="_blank" rel="noopener">
             <b>WhatsApp</b>
-            <span dir="ltr">+966 534 799 032</span>
+            <span dir="ltr">+966 53 479 9032</span>
           </a>
           <a class="c-card" href="mailto:montytaj2014@gmail.com">
             <b data-i18n="ct_mail">Email</b>
@@ -1665,7 +1632,7 @@
         <header>
           <h2>MONTASIR TAJELDEEN</h2>
           <div class="cv-sub">Senior Backend Developer | PHP/Laravel | Multi-Tenant SaaS &amp; REST APIs</div>
-          <div class="cv-meta">Riyadh, Saudi Arabia | +966 534 799 032 | montytaj2014@gmail.com | linkedin.com/in/montasir-tajeldeen</div>
+          <div class="cv-meta">Riyadh, Saudi Arabia | +966 53 479 9032 | montytaj2014@gmail.com | linkedin.com/in/montasir-tajeldeen</div>
           <div class="cv-meta">Portfolio: montytaj.github.io | GitHub: github.com/montytaj</div>
         </header>
         <h3>Professional Summary</h3>
@@ -1735,14 +1702,14 @@
         <h3>Selected Projects</h3>
         <ul>
           <li><strong>Tiger ERP &amp; Accounting (system.tiger-sd.com):</strong> Full-stack Laravel ERP covering POS, sales, purchases, multi-unit warehouses, 5-level chart of accounts, automated journal entries, multi-currency finance, RBAC, audit logging — 37 active users serving 1,000+ customers.</li>
-          <li><strong>School Interactive (school-interactive.com):</strong> Multi-tenant student management system serving 15+ schools, 25+ features, and 5,000+ students (SAIP Reg: 24-12-15547106).</li>
+          <li><strong>School Interactive (school-interactive.com):</strong> Student management system used by 15+ schools, supporting 25+ features and 5,000+ students.</li>
           <li><strong>Printed &amp; Laweh:</strong> Automated printing/translation platform and end-to-end legal services portal, both integrated with HyperPay online payments.</li>
-          <li><strong>Jewel Homes (sakanjewel.com):</strong> Furnished housing website for female students and employees in Jeddah, built end-to-end in Laravel with a full admin dashboard.</li>
+          <li><strong>Jewel Homes (sakanjewel.com):</strong> Furnished housing website for female students and employees in Jeddah, built end-to-end in Laravel with an admin dashboard for managing housing units, services, photos, FAQs, and content.</li>
         </ul>
 
         <h3>Education &amp; Certifications</h3>
         <ul>
-          <li><strong>B.Sc. in Business Studies (Management Information Systems)</strong> — Sudan University of Science &amp; Technology, Nov 2015</li>
+          <li><strong>Bachelor's Degree in Business Studies (Management Information Systems)</strong> — Sudan University of Science and Technology, Khartoum, Nov 2015</li>
           <li>AI Bootcamp (35h, Udemy Aug 2026) · AI &amp; Big Data Fundamentals (Alfaisal Univ./Coursera Aug 2026) · Master Full-Stack Laravel &amp; PHP (Coursera Apr 2024) · Intro to VueJS (Coursera Apr 2024) · Oracle DBA 11g Training (80h, Kiwi Center Sep 2016)</li>
         </ul>
       </article>
@@ -1764,12 +1731,11 @@
 
     const CFG = {
       whatsapp: "966534799032",
-      phoneDisplay: "+966 534 799 032",
+      phoneDisplay: "+966 53 479 9032",
       email: "montytaj2014@gmail.com",
       linkedin: "https://linkedin.com/in/montasir-tajeldeen",
       github: "https://github.com/montytaj",
-      cvPdfFile: "./Montasir_Tajeldeen_CV.pdf",
-      saipReg: "24-12-15547106"
+      cvPdfFile: "./Montasir_Tajeldeen_CV.pdf"
     };
 
     /* ---------------- Inline SVG System Architecture Diagram Generator ---------------- */
@@ -1814,29 +1780,29 @@
           { s: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=85", t: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80" },
           { s: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1400&q=85", t: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800&q=80" }
         ],
-        stack: ["PHP 8", "Laravel", "Multi-Tenancy", "Database per Tenant", "MySQL", "RESTful APIs", "Queues/Jobs", "RBAC"],
+        stack: ["PHP", "Laravel", "Multi-Tenancy", "Database per Tenant", "MySQL", "RESTful APIs", "Queues/Jobs", "Authorization"],
         arch: [
-          { tag: "CLIENT", label: "Merchant Portal", sub: "Self-Serve Signup" },
-          { tag: "SAAS CORE", label: "Laravel Engine", sub: "Plans & Provisioner" },
-          { tag: "ISOLATION", label: "DB per Tenant", sub: "Isolated Schemas" },
-          { tag: "ASYNC", label: "Queues & APIs", sub: "Billing & Webhooks" }
+          { tag: "CLIENT", label: "Merchant Portal", sub: "Plans & Onboarding" },
+          { tag: "SAAS CORE", label: "Laravel Engine", sub: "Packages & Config" },
+          { tag: "ISOLATION", label: "DB per Tenant", sub: "Tenant Setup" },
+          { tag: "WORKFLOWS", label: "APIs & Permissions", sub: "Queues & Validation" }
         ],
         en: {
           title: "Real Estate Ownership SaaS Platform",
-          type: "Multi-Tenant SaaS • PropTech",
+          type: "Multi-Tenant SaaS • Real Estate",
           client: "Data Insight (Sabr Al-Bayanat)",
           location: "Riyadh, Saudi Arabia",
           scope: "Multi-Tenant Backend & Automated Provisioning",
-          kpiBadge: "Zero-Touch Onboarding",
-          kpis: [["Multi-DB", "Tenant Isolation"], ["100%", "Automated Provisioning"], ["Laravel", "REST & Queues"]],
-          problem: "Real-estate firms required isolated cloud workspaces for property ownership workflows, but manual onboarding, plan setup, and tenant provisioning created operational delays.",
-          role: "Backend Developer responsible for multi-tenant architecture, package management modules, automated merchant onboarding pipelines, API integrations, validation, and performance tuning.",
-          summary: "A Laravel-based multi-tenant SaaS platform enabling real-estate merchants to choose subscription packages, configure accounts, provision isolated tenant databases, and activate services automatically without manual intervention.",
+          kpiBadge: "Automated Onboarding",
+          kpis: [["Multi-DB", "Database per Tenant"], ["Automated", "Merchant Onboarding"], ["Laravel", "REST APIs & Queues"]],
+          problem: "Real-estate merchants needed configurable SaaS plans and isolated tenant setups to activate services and manage property ownership workflows without manual intervention.",
+          role: "Backend Developer responsible for multi-tenant architecture, package management, merchant configuration, tenant setup, user workflows, permissions, API integrations, testing, and performance improvements.",
+          summary: "A Laravel-based multi-tenant SaaS platform for real-estate ownership and property-related business workflows with end-to-end automated merchant onboarding.",
           features: [
-            "End-to-end automated onboarding: plan selection, merchant configuration, tenant setup, and instant activation.",
-            "Scalable Database-per-Tenant multi-tenancy guaranteeing strict organizational data isolation.",
-            "Configurable SaaS package management, role-based permissions (RBAC), and property workflows.",
-            "RESTful API integrations, automated validation, debugging, and database query optimization."
+            "End-to-end automation enabling merchants to select subscription packages, configure accounts, activate services, and complete onboarding without manual intervention.",
+            "Scalable multi-tenant architecture and database structures (Database per Tenant) for configurable SaaS plans.",
+            "Backend modules for package management, merchant configuration, tenant setup, user workflows, and permissions.",
+            "API integrations, validation, testing, debugging, and performance improvements."
           ]
         },
         ar: {
@@ -1844,17 +1810,17 @@
           type: "منصة سحابية متعددة المستأجرين • عقار",
           client: "شركة سبر البيانات للاستشارات الإدارية (Data Insight)",
           location: "الرياض، المملكة العربية السعودية",
-          scope: "تطوير النظم الخلفية ومعمارية العزل السحابي",
-          kpiBadge: "تفعيل آلي كامل للتجار",
-          kpis: [["DB/Tenant", "عزل قواعد البيانات"], ["100%", "أتمتة تسجيل التجار"], ["Laravel", "REST & Queues"]],
-          problem: "احتاجت المنشآت العقارية إلى مساحات عمل سحابية معزولة لإدارة عمليات تملك العقارات، بينما كانت تهيئة الحسابات والباقات يدوياً تسبب بطئاً في التوسع.",
-          role: "مطور Backend مسؤول عن هندسة تعدد المستأجرين، وبناء وحدات إدارة الباقات وتهيئة التجار، وأتمتة التفعيل الكامل، وتكامل الواجهات البرمجية وتحسين الأداء.",
-          summary: "منصة SaaS مبنية بـ Laravel تتيح للشركات والوسطاء العقاريين اختيار باقات الاشتراك وتهيئة الحسابات وتفعيل الخدمات تلقائياً دون أي تدخل بشري.",
+          scope: "تطوير النظم الخلفية وهندسة تعدد المستأجرين",
+          kpiBadge: "تفعيل آلي للتجار",
+          kpis: [["DB/Tenant", "قاعدة بيانات لكل مستأجر"], ["أتمتة كاملة", "تسجيل وتفعيل التجار"], ["Laravel", "REST APIs & Queues"]],
+          problem: "احتاج التجار العقاريون إلى باقات SaaS قابلة للتخصيص وتهيئة مستأجرين معزولة لتفعيل الخدمات وإدارة عمليات تملك العقارات دون تدخل يدوي.",
+          role: "مطور Backend مسؤول عن معمارية تعدد المستأجرين، وإدارة الباقات، وتهيئة التجار، وإعداد المستأجرين، وسير العمل والصلاحيات، وتكامل الـ APIs والاختبار وتحسين الأداء.",
+          summary: "منصة SaaS مبنية بـ Laravel لتملك العقارات وسير العمل العقاري مع أتمتة كاملة لتسجيل التجار واختيار الباقات وتفعيل الخدمات دون تدخل يدوي.",
           features: [
-            "أتمتة شاملة لرحلة التاجر من اختيار الباقة وتهيئة الحساب وحتى إنشاء المستأجر والتفعيل الفوري.",
-            "معمارية Database per Tenant تضمن عزلاً كاملاً وآمناً لبيانات كل منشأة عقارية.",
-            "وحدات خلفية مرنة لإدارة الباقات، وصلاحيات المستخدمين (RBAC)، وسير عمل تملك العقارات.",
-            "تكامل واجهات APIs والتحقق البرمجي والاختبار وضبط أداء الاستعلامات."
+            "أتمتة كاملة تمكّن التجار من اختيار باقات الاشتراك وتهيئة الحسابات وتفعيل الخدمات وإكمال التسجيل دون تدخل يدوي.",
+            "معمارية متعددة المستأجرين وهياكل قواعد بيانات قابلة للتوسع لباقات SaaS القابلة للتخصيص والتهيئة التلقائية.",
+            "وحدات خلفية لإدارة الباقات، وتهيئة التجار، وإعداد المستأجرين، وسير عمل المستخدمين والصلاحيات.",
+            "تكامل الواجهات البرمجية (APIs)، والتحقق، والاختبار، وتصحيح الأخطاء، وتحسين الأداء."
           ]
         }
       },
@@ -1920,70 +1886,53 @@
         cat: "lms",
         tier: "A",
         featured: true,
-        year: "2024 – Present",
+        year: "2024",
         live_url: "https://school-interactive.com/",
-        saip: "24-12-15547106",
         images: [
           { s: "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1400&q=85", t: "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=800&q=80" },
           { s: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=85", t: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" }
         ],
-        stack: ["Laravel", "MySQL", "Multi-Tenancy", "Noor Import", "SMS Gateway", "Bootstrap", "Ajax", "PDF Reports"],
+        stack: ["Laravel", "PHP", "MySQL", "Blade", "Bootstrap", "Ajax"],
         arch: [
-          { tag: "TENANTS", label: "*.school-interactive", sub: "15+ School Subdomains" },
-          { tag: "BACKEND", label: "Laravel Multi-Tenant", sub: "25+ Operational Modules" },
-          { tag: "INTEGRATIONS", label: "Noor & SMS", sub: "Roster Sync & Alerts" },
-          { tag: "DATA", label: "Isolated MySQL", sub: "5,000+ Student Records" }
+          { tag: "SCHOOLS", label: "15+ Schools", sub: "School Portals" },
+          { tag: "BACKEND", label: "Laravel System", sub: "25+ Core Features" },
+          { tag: "USERS", label: "Student Management", sub: "5,000+ Students" },
+          { tag: "DATA", label: "MySQL Database", sub: "Structured Records" }
         ],
         en: {
-          title: "School Interactive — Multi-Tenant School ERP",
-          type: "Multi-Tenant SaaS • EdTech",
-          client: "15+ Active Schools in Saudi Arabia",
+          title: "School Interactive — Student Management System",
+          type: "School Management System",
+          client: "15+ Schools",
           location: "Saudi Arabia",
-          scope: "End-to-End Architecture, Multi-Tenancy & 25+ Modules",
+          scope: "End-to-End Student Management System (25+ Features)",
           kpiBadge: "15+ Schools · 5,000+ Students",
-          kpis: [["15+", "Active Schools"], ["5,000+", "Students Served"], ["25+", "Platform Features"]],
-          problem: "Schools relied on fragmented spreadsheets and paperwork for attendance, behavioral logs, weekly teacher plans, and parent alerts, lacking centralized visibility.",
-          role: "Architected and built the multi-tenant Laravel platform end-to-end, including subdomain tenant isolation, ministerial Noor data import, SMS alerting, and automated PDF reporting.",
-          summary: "A production multi-tenant student and school management ecosystem registered with SAIP (24-12-15547106), serving 15+ schools and 5,000+ students across 25+ integrated features on isolated school subdomains.",
+          kpis: [["15+", "Schools Served"], ["5,000+", "Students"], ["25+", "Platform Features"]],
+          problem: "Schools needed a unified student management system capable of supporting multiple schools and thousands of students across daily school workflows.",
+          role: "Handled requirements analysis, system design, Laravel backend development, hosting, deployment, and technical support.",
+          summary: "Delivered School Interactive, a student management system used by 15+ schools, supporting 25+ features and 5,000+ students (school-interactive.com).",
           features: [
-            "Multi-tenant subdomain architecture serving 15+ schools with strict campus data isolation.",
-            "One-click import and sync of student and educator rosters from the Noor system.",
-            "Real-time attendance tracking, student conduct logs, weekly lesson plans, and staff appraisals.",
-            "Role-based SMS notifications connecting school leadership, teachers, and parents."
-          ],
-          schools: [
-            { name: "Al-Shaheed School", sub: "shahid", url: "https://shahid.school-interactive.com" },
-            { name: "King Khalid Intermediate", sub: "kingkhalid", url: "https://kingkhalid.school-interactive.com" },
-            { name: "Ibn Saad Elementary", sub: "ibnsaed", url: "https://ibnsaed.school-interactive.com" },
-            { name: "Al-Petra Schools", sub: "petra", url: "https://petra.school-interactive.com" },
-            { name: "Al-Najah Secondary", sub: "alnajah", url: "https://alnajah.school-interactive.com" },
-            { name: "Al-Noor School", sub: "alnoor", url: "https://alnoor.school-interactive.com" }
+            "Used in production by 15+ schools serving 5,000+ students.",
+            "Supports 25+ integrated school and student management features.",
+            "Built in Laravel and MySQL with full lifecycle support from design to deployment.",
+            "Deployed live at school-interactive.com."
           ]
         },
         ar: {
-          title: "منظومة المدرسة التفاعلية (School Interactive)",
-          type: "سحابي متعدد المستأجرين • تقنية التعليم",
-          client: "أكثر من 15 مدرسة في المملكة",
+          title: "المدرسة التفاعلية (School Interactive)",
+          type: "نظام إدارة مدارس وطلاب",
+          client: "أكثر من 15 مدرسة",
           location: "المملكة العربية السعودية",
-          scope: "هندسة وتطوير المنظومة بالكامل (+25 ميزة)",
+          scope: "تطوير نظام متكامل لإدارة الطلاب والمدارس (+25 ميزة)",
           kpiBadge: "+15 مدرسة · +5,000 طالب",
-          kpis: [["15+", "مدرسة مخدومة"], ["5,000+", "طالب مسجل"], ["25+", "ميزة تشغيلية"]],
-          problem: "كانت المدارس تعتمد على السجلات الورقية والملفات المتفرقة لمتابعة الحضور والسلوك والخطط الأسبوعية وإشعارات أولياء الأمور.",
-          role: "تصميم وبناء المنصة متعددة المستأجرين بالكامل بـ Laravel، شاملة عزل بيانات المدارس بنطاقات فرعية مستقلة، واستيراد بيانات نور، وبوابات الرسائل والتقارير.",
-          summary: "منظومة إدارة مدرسية سحابية مسجلة بالهيئة السعودية للملكية الفكرية (24-12-15547106) تخدم أكثر من 15 مدرسة وأكثر من 5,000 طالب عبر أكثر من 25 ميزة متكاملة.",
+          kpis: [["15+", "مدرسة مستفيدة"], ["5,000+", "طالب"], ["25+", "ميزة متكاملة"]],
+          problem: "احتاجت المدارس إلى نظام موحد لإدارة شؤون الطلاب والعمليات المدرسية يخدم عدة مدارس وآلاف الطلاب بكفاءة.",
+          role: "تحليل المتطلبات، تصميم النظام، تطوير النواة الخلفية بـ Laravel، الاستضافة، النشر، والدعم الفني.",
+          summary: "نظام إدارة طلاب ومدارس تخدمه المنظومة لأكثر من 15 مدرسة، ويدعم أكثر من 25 ميزة وأكثر من 5,000 طالب (school-interactive.com).",
           features: [
-            "معمارية متعددة المستأجرين تمنح كل مدرسة نطاقاً فرعياً مستقلاً وعزلاً كاملاً لبياناتها.",
-            "استيراد وتحديث بيانات الطلاب والمعلمين من نظام نور بسهولة وسرعة.",
-            "متابعة الحضور والغياب والسلوك الطلابي، واعتماد الخطط الأسبوعية وتقييم الأداء.",
-            "تنبيهات ورسائل SMS موجهة لأولياء الأمور والكوادر مع تقارير PDF فورية."
-          ],
-          schools: [
-            { name: "مدرسة الشهيد", sub: "shahid", url: "https://shahid.school-interactive.com" },
-            { name: "متوسطة الملك خالد", sub: "kingkhalid", url: "https://kingkhalid.school-interactive.com" },
-            { name: "ابتدائية ابن سعد", sub: "ibnsaed", url: "https://ibnsaed.school-interactive.com" },
-            { name: "ابتدائية ومتوسطة البتراء", sub: "petra", url: "https://petra.school-interactive.com" },
-            { name: "متوسطة وثانوية النجاح", sub: "alnajah", url: "https://alnajah.school-interactive.com" },
-            { name: "مدرسة النور", sub: "alnoor", url: "https://alnoor.school-interactive.com" }
+            "يُستخدم فعلياً في أكثر من 15 مدرسة ويخدم أكثر من 5,000 طالب.",
+            "يدعم أكثر من 25 ميزة متكاملة لإدارة شؤون الطلاب والعمليات المدرسية.",
+            "مبني بـ Laravel وMySQL مع تولي التصميم والتطوير والاستضافة والنشر والدعم الفني.",
+            "منشور حياً على الرابط school-interactive.com."
           ]
         }
       },
@@ -1998,47 +1947,47 @@
           { s: "https://images.unsplash.com/photo-1562564055-71e051d33c19?auto=format&fit=crop&w=1400&q=85", t: "https://images.unsplash.com/photo-1562564055-71e051d33c19?auto=format&fit=crop&w=800&q=80" },
           { s: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1400&q=85", t: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80" }
         ],
-        stack: ["Laravel", "PHP", "MySQL", "HyperPay API", "Webhooks", "REST APIs", "File Processing"],
+        stack: ["Laravel", "PHP", "MySQL", "HyperPay", "Webhooks", "RESTful APIs"],
         arch: [
-          { tag: "ORDER", label: "Upload & Quote", sub: "Dynamic Price Rules" },
-          { tag: "PAYMENT", label: "HyperPay Gateway", sub: "Secure Checkout + Webhook" },
-          { tag: "WORKFLOW", label: "Print & Translate", sub: "Automated Dispatch" },
-          { tag: "DELIVERY", label: "Order Tracking", sub: "Status & Notifications" }
+          { tag: "ORDER", label: "Automated Ordering", sub: "Print & Translation" },
+          { tag: "PAYMENT", label: "HyperPay Gateway", sub: "Online Checkout" },
+          { tag: "BACKEND", label: "Laravel Engine", sub: "Order Processing" },
+          { tag: "DELIVERY", label: "Delivery Workflow", sub: "Fulfillment Flow" }
         ],
         en: {
-          title: "Printed — Automated Print & Translation Platform",
-          type: "E-Commerce & Workflow Automation",
-          client: "Commercial Printing & Translation Service",
+          title: "Printed — Printing & Translation Platform",
+          type: "Automated Platform & Payments",
+          client: "Printing & Translation Service",
           location: "Saudi Arabia",
-          scope: "Ordering Automation, HyperPay Payments & Delivery Workflows",
+          scope: "Automated Ordering, HyperPay Payments & Delivery Workflows",
           kpiBadge: "HyperPay + Automated Delivery",
-          kpis: [["HyperPay", "Online Payments"], ["Automated", "Order & Quote Flow"], ["End-to-End", "Delivery Pipeline"]],
-          problem: "Customers previously ordered printing and certified translation via manual messaging, creating pricing errors, payment delays, and fragmented delivery tracking.",
-          role: "Designed and implemented the Laravel backend, dynamic order calculation engine, HyperPay payment & webhook verification flow, and automated fulfillment/delivery tracking.",
-          summary: "A full-service printing and translation platform that automated document ordering, instant quoting, HyperPay online payments, and delivery status workflows.",
+          kpis: [["HyperPay", "Online Payments"], ["Automated", "Ordering Flow"], ["End-to-End", "Delivery Workflows"]],
+          problem: "Printing and translation operations needed an automated platform unifying ordering, online payment processing, and delivery workflows.",
+          role: "Handled requirements analysis, system design, Laravel backend development, HyperPay payment integration, delivery workflows, deployment, and technical support.",
+          summary: "Launched Printed, a full-service printing and translation platform that automated ordering, HyperPay payments, and delivery workflows.",
           features: [
-            "Automated ordering and dynamic pricing for printing, binding, and translation options.",
-            "Secure HyperPay payment gateway integration with idempotent webhook verification.",
-            "Structured file-upload pipeline routing verified documents to production.",
-            "End-to-end delivery workflow tracking with automated customer status updates."
+            "Automated ordering workflow for printing and translation services.",
+            "Integrated with HyperPay for secure online payment processing.",
+            "Automated delivery workflows tracking orders through completion.",
+            "Built in Laravel with full hosting, deployment, and technical support."
           ]
         },
         ar: {
-          title: "منصة Printed للطباعة والترجمة الآلية",
-          type: "تجارة إلكترونية وأتمتة خدمات",
-          client: "قطاع خدمات الطباعة والترجمة",
+          title: "منصة Printed للطباعة والترجمة",
+          type: "منصة خدمات مؤتمتة ومدفوعات",
+          client: "خدمات الطباعة والترجمة",
           location: "المملكة العربية السعودية",
-          scope: "أتمتة الطلبات، ربط HyperPay، وسير عمل التوصيل",
-          kpiBadge: "تكامل HyperPay والتوصيل الآلي",
-          kpis: [["HyperPay", "مدفوعات إلكترونية"], ["آلي", "تسعير وطلب فوري"], ["متكامل", "تتبع حتى التسليم"]],
-          problem: "كانت طلبات الطباعة والترجمة تتم يدوياً عبر الرسائل، مما يسبب أخطاء تسعير وتأخيراً في تأكيد السداد وتتبع التوصيل.",
-          role: "تطوير النواة الخلفية بـ Laravel، ومحرك احتساب الطلبات، وتكامل بوابة الدفع HyperPay والتحقق عبر Webhooks، وأتمتة مراحل التجهيز والتوصيل.",
-          summary: "منصة متكاملة لخدمات الطباعة والترجمة أتمتت عملية رفع الملفات والطلب والسداد الإلكتروني عبر HyperPay وتتبع التوصيل.",
+          scope: "أتمتة الطلبات، مدفوعات HyperPay، وسير عمل التوصيل",
+          kpiBadge: "HyperPay وأتمتة التوصيل",
+          kpis: [["HyperPay", "مدفوعات إلكترونية"], ["آلي", "سير عمل الطلبات"], ["متكامل", "سير عمل التوصيل"]],
+          problem: "احتاجت خدمات الطباعة والترجمة إلى منصة مؤتمتة تجمع بين تقديم الطلبات، والسداد الإلكتروني، وسير عمل التوصيل.",
+          role: "تحليل المتطلبات، تصميم النظام، تطوير النواة الخلفية بـ Laravel، ربط مدفوعات HyperPay، أتمتة التوصيل، النشر والدعم الفني.",
+          summary: "منصة متكاملة لخدمات الطباعة والترجمة أتمتت الطلبات ومدفوعات HyperPay وسير عمل التوصيل.",
           features: [
-            "تسعير وطلب آلي لخيارات الطباعة والتجليد والترجمة دون تدخل يدوي.",
-            "ربط آمن ومباشر مع بوابة الدفع HyperPay مع تحقق موثوق عبر Webhooks.",
-            "معالجة منظمة لرفع المستندات وتوجيهها مباشرة لخطوط الإنتاج.",
-            "تتبع كامل لمراحل التجهيز والتوصيل مع إشعارات محدثة للعميل."
+            "أتمتة كاملة لتقديم وإدارة طلبات الطباعة والترجمة.",
+            "تكامل مع بوابة الدفع الإلكتروني HyperPay.",
+            "أتمتة سير عمل التوصيل ومتابعة الطلبات.",
+            "مبنية بـ Laravel مع تولي الاستضافة والنشر والدعم الفني."
           ]
         }
       },
@@ -2053,47 +2002,45 @@
           { s: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1400&q=85", t: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80" },
           { s: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1400&q=85", t: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80" }
         ],
-        stack: ["Laravel", "MySQL", "HyperPay API", "Webhooks", "RBAC", "Ajax"],
+        stack: ["Laravel", "PHP", "MySQL", "HyperPay", "Webhooks", "Authorization"],
         arch: [
-          { tag: "CLIENTS", label: "Legal Portal", sub: "Requests & Messaging" },
-          { tag: "BACKEND", label: "Laravel Workflow", sub: "Role Access & Cases" },
-          { tag: "BILLING", label: "HyperPay Payments", sub: "Verified Transactions" },
-          { tag: "ADVISORS", label: "Lawyers Desk", sub: "Secure Consultations" }
+          { tag: "CLIENTS", label: "Client Portal", sub: "Legal Requests" },
+          { tag: "BACKEND", label: "Laravel Workflow", sub: "Communication Flow" },
+          { tag: "PAYMENTS", label: "HyperPay", sub: "Secure Online Pay" },
+          { tag: "LEGAL", label: "Legal Professionals", sub: "Client Advisory" }
         ],
         en: {
           title: "Laweh Legal Services Platform",
-          type: "Professional Services Platform",
-          client: "Legal Services Sector",
+          type: "Legal Services Platform",
+          client: "Laweh Legal Platform",
           location: "Saudi Arabia",
           scope: "End-to-End Laravel Platform & HyperPay Online Payments",
           kpiBadge: "End-to-End Laravel + HyperPay",
-          kpis: [["HyperPay", "Secure Billing"], ["RBAC", "Client & Lawyer Roles"], ["Laravel", "Full-Stack Build"]],
-          problem: "Connecting legal clients with licensed advisors required structured consultation workflows, clear role boundaries, and reliable online payment verification.",
-          role: "Built the Laweh platform end-to-end in Laravel — implementing client/advisor workflows, communication channels, access controls, and HyperPay online payment integration.",
-          summary: "An end-to-end Laravel legal services platform connecting clients with legal professionals through structured communication workflows and secure HyperPay online payments.",
+          kpis: [["HyperPay", "Secure Payments"], ["Workflows", "Client–Legal Comm."], ["Laravel", "End-to-End Build"]],
+          problem: "Clients and legal professionals needed a structured Laravel platform combining secure online payments with organized communication workflows.",
+          role: "Built the Laweh Legal Services Platform end-to-end in Laravel, integrating secure HyperPay online payments and communication workflows between clients and legal professionals.",
+          summary: "Built Laweh Legal Services Platform end-to-end in Laravel, including secure HyperPay online payments and communication workflows between clients and legal professionals.",
           features: [
-            "End-to-end consultation request, assignment, and client–lawyer communication workflows.",
-            "Secure HyperPay payment integration with verified transaction logging.",
-            "Role-based access control separating client portals, legal professionals, and administrators.",
-            "Clean relational database schema tracking requests, documents, and payment history."
+            "Built end-to-end in Laravel with structured database and authorization design.",
+            "Integrated secure HyperPay online payments.",
+            "Structured communication workflows connecting clients and legal professionals."
           ]
         },
         ar: {
           title: "منصة لاوه للخدمات القانونية (Laweh)",
-          type: "منصة خدمات مهنية وقانونية",
-          client: "قطاع الخدمات والاستشارات القانونية",
+          type: "منصة خدمات قانونية",
+          client: "منصة لاوه القانونية",
           location: "المملكة العربية السعودية",
-          scope: "بناء المنصة بالكامل بـ Laravel وتكامل HyperPay",
+          scope: "بناء المنصة بالكامل بـ Laravel ومدفوعات HyperPay",
           kpiBadge: "Laravel متكامل + HyperPay",
-          kpis: [["HyperPay", "دفع إلكتروني آمن"], ["RBAC", "أدوار العملاء والمحامين"], ["Laravel", "بناء شامل"]],
-          problem: "احتاج ربط العملاء بالمحامين والمستشارين القانونيين إلى بيئة منظمة للتواصل وإدارة الطلبات مع تحصيل إلكتروني آمن وموثوق.",
-          role: "بناء منصة لاوه من الصفر بـ Laravel، شاملة مسارات التواصل بين العملاء والمختصين القانونيين، وإدارة الصلاحيات، وتكامل الدفع الإلكتروني عبر HyperPay.",
-          summary: "منصة خدمات قانونية متكاملة بـ Laravel تربط العملاء بالمستشارين القانونيين مع سير عمل منظم للتواصل ومدفوعات إلكترونية آمنة عبر HyperPay.",
+          kpis: [["HyperPay", "مدفوعات آمنة"], ["تواصل", "بين العملاء والقانونيين"], ["Laravel", "بناء كامل"]],
+          problem: "احتاج العملاء والمختصون القانونيون إلى منصة منظمة بـ Laravel تجمع بين الدفع الإلكتروني الآمن ومسارات التواصل المنظمة.",
+          role: "بناء منصة لاوه للخدمات القانونية بالكامل بـ Laravel، شاملة المدفوعات الإلكترونية الآمنة عبر HyperPay ومسارات التواصل بين العملاء والمختصين القانونيين.",
+          summary: "منصة خدمات قانونية مبنية بالكامل بـ Laravel، تتضمن مدفوعات إلكترونية آمنة عبر HyperPay ومسارات تواصل بين العملاء والمختصين القانونيين.",
           features: [
-            "سير عمل منظم لإدارة الطلبات والاستشارات والتواصل بين العملاء والمختصين القانونيين.",
-            "تكامل آمن مع بوابة الدفع الإلكتروني HyperPay وتوثيق سجل العمليات المالية.",
-            "نظام صلاحيات متدرج يفصل بين بوابات العملاء والمستشارين ولوحة الإدارة.",
-            "تصميم متين لقاعدة البيانات لمتابعة حالة الطلبات وسجل المراسلات والمدفوعات."
+            "بناء كامل للمنصة باستخدام Laravel مع تصميم منظم لقاعدة البيانات والصلاحيات.",
+            "تكامل آمن للمدفوعات الإلكترونية عبر بوابة HyperPay.",
+            "مسارات تواصل منظمة تربط بين العملاء والمختصين القانونيين."
           ]
         }
       },
@@ -2108,12 +2055,12 @@
           { s: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1400&q=85", t: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80" },
           { s: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1400&q=85", t: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80" }
         ],
-        stack: ["Moodle LMS", "PHP", "MySQL/MariaDB", "Responsive Theme", "Analytics Dashboard"],
+        stack: ["Moodle LMS", "PHP", "MySQL", "HTML5", "CSS3", "Bootstrap"],
         arch: [
-          { tag: "UI/UX", label: "Custom Theme", sub: "Responsive Portal" },
-          { tag: "LMS CORE", label: "Upgraded Moodle", sub: "Hardened & Tuned" },
-          { tag: "REPORTING", label: "Admin Analytics", sub: "Training Lifecycle KPIs" },
-          { tag: "DATABASE", label: "Optimized SQL", sub: "High Reliability" }
+          { tag: "UI/UX", label: "Responsive Theme", sub: "Redesigned Portal" },
+          { tag: "LMS CORE", label: "Upgraded Moodle", sub: "Reliability & Speed" },
+          { tag: "REPORTING", label: "Admin Dashboard", sub: "Training Analytics" },
+          { tag: "DATABASE", label: "MySQL", sub: "Lifecycle Reporting" }
         ],
         en: {
           title: "Government Training Entity LMS Modernization",
@@ -2216,45 +2163,45 @@
           { s: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1400&q=85", t: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80" },
           { s: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1400&q=85", t: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=80" }
         ],
-        stack: ["Laravel", "PHP", "MySQL", "Blade", "Bootstrap", "Admin Dashboard", "Media Management"],
+        stack: ["Laravel", "PHP", "MySQL", "Blade", "Bootstrap"],
         arch: [
-          { tag: "PUBLIC", label: "Housing Portal", sub: "Units, Photos & FAQs" },
-          { tag: "ADMIN", label: "Laravel Dashboard", sub: "Units & Services CMS" },
-          { tag: "STORAGE", label: "MySQL + Media", sub: "Listings & Galleries" },
-          { tag: "LIVE", label: "Production Host", sub: "sakanjewel.com" }
+          { tag: "PUBLIC", label: "Housing Website", sub: "Units, Photos & FAQs" },
+          { tag: "ADMIN", label: "Admin Dashboard", sub: "Units, Services & Content" },
+          { tag: "STORAGE", label: "MySQL Database", sub: "Units & Photo Galleries" },
+          { tag: "LIVE", label: "Production Site", sub: "sakanjewel.com" }
         ],
         en: {
-          title: "Jewel Homes — Furnished Housing Platform",
-          type: "Real Estate & CMS Platform • Laravel",
+          title: "Jewel Homes — Furnished Housing Website",
+          type: "Furnished Housing • Laravel",
           client: "Jewel Homes (مساكن جويل)",
           location: "Jeddah, Saudi Arabia",
-          scope: "End-to-End Laravel Build & Full Admin Dashboard",
-          kpiBadge: "Live Laravel + Admin CMS",
-          kpis: [["Laravel", "End-to-End Build"], ["Full CMS", "Admin Dashboard"], ["Live", "sakanjewel.com"]],
-          problem: "Jewel Homes needed a dedicated online platform showcasing furnished housing units for female students and employees in Jeddah, with a simple dashboard to manage listings, photos, services, and FAQs.",
-          role: "Built and deployed the entire Laravel application end-to-end, including the public housing showcase and a full administrative dashboard for managing units, services, galleries, and FAQs.",
-          summary: "A furnished housing website for female students and employees in Jeddah, built end-to-end in Laravel with a complete admin dashboard for managing housing units, services, photos, and FAQs.",
+          scope: "End-to-End Laravel Build & Admin Dashboard",
+          kpiBadge: "Live Laravel + Admin Dashboard",
+          kpis: [["Laravel", "End-to-End Build"], ["Dashboard", "Units, Photos & FAQs"], ["Live", "sakanjewel.com"]],
+          problem: "Jewel Homes needed a furnished housing website for female students and employees in Jeddah with an admin dashboard to manage housing units, services, photos, FAQs, and content.",
+          role: "Built Jewel Homes end-to-end in Laravel with a full admin dashboard for managing housing units, services, photos, FAQs, and content.",
+          summary: "Furnished housing website for female students and employees in Jeddah, built end-to-end in Laravel with a full admin dashboard for managing housing units, services, photos, FAQs, and content (sakanjewel.com).",
           features: [
-            "Dedicated admin dashboard for creating and updating housing units, services, photo galleries, and FAQs.",
-            "Clean, responsive resident-facing website tailored for female students and employees in Jeddah.",
-            "Structured Laravel & MySQL backend deployed live in production at sakanjewel.com."
+            "Admin dashboard for managing housing units, services, photos, FAQs, and content.",
+            "Furnished housing showcase tailored for female students and employees in Jeddah.",
+            "Built end-to-end in Laravel and deployed live at sakanjewel.com."
           ]
         },
         ar: {
-          title: "مساكن جويل (Jewel Homes) — منصة السكن المفروش",
-          type: "منصة عقارية ولوحة إدارة • Laravel",
+          title: "مساكن جويل (Jewel Homes) — موقع سكن مفروش",
+          type: "سكن مفروش • Laravel",
           client: "مساكن جويل (Jewel Homes)",
           location: "جدة، المملكة العربية السعودية",
-          scope: "بناء متكامل بـ Laravel مع لوحة تحكم إدارية شاملة",
+          scope: "بناء كامل بـ Laravel مع لوحة تحكم إدارية",
           kpiBadge: "موقع حي + لوحة تحكم",
-          kpis: [["Laravel", "بناء متكامل"], ["لوحة إدارة", "إدارة الوحدات والصور"], ["حيّ", "sakanjewel.com"]],
-          problem: "احتاجت «مساكن جويل» إلى منصة رقمية متخصصة لعرض الوحدات السكنية المفروشة للطالبات والموظفات في جدة مع لوحة تحكم سهلة لإدارة الوحدات والصور والخدمات والأسئلة الشائعة.",
-          role: "بناء ونشر المنصة بالكامل بـ Laravel شاملة واجهة العرض للزوار ولوحة تحكم إدارية متكاملة لإدارة الوحدات والخدمات والصور والأسئلة الشائعة.",
-          summary: "موقع سكن مفروش للطالبات والموظفات في جدة، مبني بالكامل بـ Laravel مع لوحة تحكم شاملة لإدارة الوحدات السكنية والخدمات والصور والأسئلة الشائعة.",
+          kpis: [["Laravel", "بناء كامل"], ["لوحة تحكم", "الوحدات والصور والمحتوى"], ["حيّ", "sakanjewel.com"]],
+          problem: "احتاجت «مساكن جويل» إلى موقع سكن مفروش للطالبات والموظفات في جدة مع لوحة تحكم لإدارة الوحدات والخدمات والصور والأسئلة الشائعة والمحتوى.",
+          role: "بناء موقع مساكن جويل بالكامل بـ Laravel مع لوحة تحكم لإدارة الوحدات السكنية والخدمات والصور والأسئلة الشائعة والمحتوى.",
+          summary: "موقع سكن مفروش للطالبات والموظفات في جدة، مبني كاملًا بـ Laravel، مع لوحة تحكم لإدارة الوحدات والخدمات والصور والأسئلة الشائعة والمحتوى (sakanjewel.com).",
           features: [
-            "لوحة تحكم إدارية متكاملة لإدارة الوحدات السكنية، الخدمات، معارض الصور، والأسئلة الشائعة.",
-            "واجهة عرض متجاوبة ومنظمة تناسب الطالبات والموظفات الباحثات عن سكن مفروش في جدة.",
-            "نواة خلفية بـ Laravel وMySQL منشورة حياً على النطاق sakanjewel.com."
+            "لوحة تحكم لإدارة الوحدات السكنية، الخدمات، الصور، الأسئلة الشائعة، والمحتوى.",
+            "موقع سكن مفروش مخصص للطالبات والموظفات في جدة.",
+            "مبني بالكامل بـ Laravel ومنشور حياً على الرابط sakanjewel.com."
           ]
         }
       },
@@ -2374,45 +2321,45 @@
         images: [
           { s: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1400&q=85", t: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80" }
         ],
-        stack: ["PHP", "Oracle DB", "MySQL", "REST / XML Web Services", "API Docs", "Backup & Recovery"],
+        stack: ["PHP", "MySQL", "Oracle", "RESTful APIs", "Web Services", "Backup & Recovery"],
         arch: [
           { tag: "PORTALS", label: "Institutional Apps", sub: "Automated Workflows" },
-          { tag: "APIs", label: "REST / XML Layer", sub: "External Integrations" },
-          { tag: "DBA", label: "Oracle & MySQL", sub: "Schema & Tuning" },
-          { tag: "SAFETY", label: "Backup & DR", sub: "Recovery Policies" }
+          { tag: "APIs", label: "Web Services", sub: "External Integrations" },
+          { tag: "DBA", label: "Oracle & MySQL", sub: "Design & Management" },
+          { tag: "SAFETY", label: "Backup & Recovery", sub: "Data Integrity" }
         ],
         en: {
           title: "National Service Institutional Systems & API Hub",
-          type: "Government Systems & Database Admin",
+          type: "Institutional Systems & Database Admin",
           client: "Ministry of Defense — National Service Coordination",
           location: "Sudan",
           scope: "Institutional Web Platforms, External APIs & Oracle/MySQL DBA",
-          kpiBadge: "4+ Years · Oracle & MySQL",
-          kpis: [["4+ Yrs", "Institutional Delivery"], ["Oracle + MySQL", "DBA & Recovery"], ["REST / XML", "Documented APIs"]],
-          problem: "Manual inter-departmental coordination and disconnected stakeholder data slowed down institutional service workflows.",
-          role: "Full Stack Web Developer building automated institutional web platforms, creating API documentation and web services for external integrations, and administering MySQL & Oracle databases.",
-          summary: "Automated institutional web platforms, external REST/XML integration services, and managed MySQL & Oracle databases supporting national service coordination workflows.",
+          kpiBadge: "2016–2020 · Oracle & MySQL",
+          kpis: [["2016–2020", "Institutional Delivery"], ["Oracle + MySQL", "DBA & Recovery"], ["API Docs", "External Web Services"]],
+          problem: "Institutional workflows and stakeholder communication needed automated web platforms, documented external integration services, and reliable database administration.",
+          role: "Full Stack Web Developer building automated institutional systems, creating API documentation and web services for external integrations, and designing/managing MySQL and Oracle databases.",
+          summary: "Automated institutional web platforms, external web services with API documentation, and managed MySQL & Oracle databases including backup and recovery.",
           features: [
-            "Developed automated web platforms streamlining institutional workflows and stakeholder communication.",
-            "Built and documented REST and XML web services for external agency integrations.",
-            "Designed, administered, and secured MySQL and Oracle databases including backup and recovery."
+            "Developed automated systems and web platforms to improve institutional workflows and stakeholder communication.",
+            "Created API documentation and web services for external integrations.",
+            "Designed and managed MySQL and Oracle databases, including backup and recovery."
           ]
         },
         ar: {
           title: "الأنظمة المؤسسية وواجهات التكامل (الخدمة الوطنية)",
-          type: "أنظمة مؤسسية وحكومية • قواعد بيانات",
+          type: "أنظمة مؤسسية • قواعد بيانات",
           client: "وزارة الدفاع — المنسقية العامة للخدمة الوطنية",
           location: "السودان",
           scope: "تطوير الأنظمة المؤسسية، واجهات التكامل، وإدارة MySQL وOracle",
-          kpiBadge: "4+ سنوات · Oracle & MySQL",
-          kpis: [["4+ سنوات", "عمل مؤسسي"], ["Oracle & MySQL", "إدارة ونسخ احتياطي"], ["REST / XML", "توثيق وتكامل"]],
-          problem: "تطلبت الإجراءات المؤسسية والتواصل بين الإدارات والجهات الشريكة أتمتة موثوقة وواجهات ربط موثقة وقواعد بيانات مستقرة.",
-          role: "مطور ويب متكامل لتطوير الأنظمة المؤسسية المؤتمتة وتوثيق خدمات الويب للتكامل الخارجي، وتصميم وإدارة قواعد بيانات MySQL وOracle والنسخ الاحتياطي.",
-          summary: "تطوير أنظمة ومنصات ويب مؤتمتة لتحسين سير العمل المؤسسي والتواصل مع أصحاب المصلحة، مع واجهات برمجية موثقة وإدارة قواعد بيانات MySQL وOracle.",
+          kpiBadge: "2016–2020 · Oracle & MySQL",
+          kpis: [["2016–2020", "عمل مؤسسي"], ["Oracle & MySQL", "إدارة ونسخ احتياطي"], ["API Docs", "توثيق وخدمات ويب"]],
+          problem: "تطلبت الإجراءات المؤسسية والتواصل مع أصحاب المصلحة أنظمة ويب مؤتمتة وخدمات تكامل موثقة وإدارة مستقرة لقواعد البيانات.",
+          role: "مطور ويب متكامل لتطوير الأنظمة المؤسسية المؤتمتة وتوثيق الـ APIs وخدمات الويب للتكامل الخارجي، وتصميم وإدارة قواعد بيانات MySQL وOracle والنسخ الاحتياطي.",
+          summary: "تطوير أنظمة ومنصات ويب مؤتمتة لتحسين سير العمل المؤسسي والتواصل مع أصحاب المصلحة، مع توثيق الـ APIs وخدمات التكامل وإدارة قواعد بيانات MySQL وOracle.",
           features: [
-            "بناء أنظمة ومنصات ويب مؤتمتة لتبسيط إجراءات العمل المؤسسي.",
-            "إعداد وتوثيق واجهات برمجية وخدمات ويب (REST وXML) للتكامل الخارجي.",
-            "تصميم وإدارة قواعد بيانات MySQL وOracle شاملة خطط النسخ الاحتياطي والاستعادة."
+            "تطوير أنظمة ومنصات ويب مؤتمتة لتحسين سير العمل المؤسسي والتواصل مع أصحاب المصلحة.",
+            "إعداد توثيق الـ APIs وخدمات الويب للتكامل الخارجي.",
+            "تصميم وإدارة قواعد بيانات MySQL وOracle شاملة النسخ الاحتياطي والاستعادة."
           ]
         }
       },
@@ -2475,7 +2422,7 @@
         id: "saas", ic: "☁", hot: true,
         en: {
           t: "Multi-Tenant SaaS Architecture",
-          d: "Scalable Laravel SaaS platforms with strict database-per-tenant isolation and zero-touch merchant onboarding.",
+          d: "Scalable Laravel SaaS platforms with database-per-tenant isolation and automated merchant onboarding.",
           b: ["Database-per-tenant & subdomain architecture", "Automated subscription & tenant provisioning", "Granular RBAC permissions & API layer"]
         },
         ar: {
@@ -2513,40 +2460,40 @@
       {
         id: "payments", ic: "⇄", hot: false,
         en: {
-          t: "HyperPay & Payment Gateway Integrations",
-          d: "Proven production experience integrating HyperPay, webhooks, and automated checkout/delivery workflows.",
-          b: ["HyperPay & Saudi payment gateway integration", "Idempotent webhook handling & verification", "Automated invoicing & fulfillment triggers"]
+          t: "HyperPay, Payment Gateways & Webhooks",
+          d: "Production experience integrating HyperPay, payment gateways, webhooks, and third-party APIs.",
+          b: ["HyperPay & payment gateway integrations", "Webhook processing & payment verification", "Third-party APIs & automated workflows"]
         },
         ar: {
-          t: "ربط بوابات الدفع (HyperPay) والتكاملات",
-          d: "خبرة إنتاجية مثبتة في ربط HyperPay والـ Webhooks وأتمتة الدفع الإلكتروني وسير عمل الطلبات.",
-          b: ["ربط HyperPay وبوابات الدفع السعودية", "معالجة آمنة للـ Webhooks ومنع تكرار العمليات", "أتمتة الفوترة وتحديث حالة الطلبات والتوصيل"]
+          t: "ربط بوابات الدفع (HyperPay) والـ Webhooks",
+          d: "خبرة إنتاجية في ربط HyperPay وبوابات الدفع والـ Webhooks وواجهات الطرف الثالث.",
+          b: ["تكامل HyperPay وبوابات الدفع الإلكتروني", "معالجة الـ Webhooks والتحقق من الدفع", "ربط واجهات الطرف الثالث وأتمتة سير العمل"]
         }
       },
       {
         id: "dba", ic: "◈", hot: false,
         en: {
           t: "MySQL & Oracle Database Engineering",
-          d: "Schema normalization, slow-query optimization, indexing, and reliable backup & recovery routines.",
-          b: ["Relational schema design & composite indexes", "Slow-query profiling & N+1 elimination", "Automated backup & recovery strategies"]
+          d: "Database design, query optimization, indexing, and reliable backup & recovery routines.",
+          b: ["Database design & relational modeling", "SQL query optimization & debugging", "Backup and recovery management"]
         },
         ar: {
           t: "تصميم وضبط قواعد البيانات (MySQL & Oracle)",
-          d: "تصميم الجداول والعلاقات، تسريع الاستعلامات البطيئة، وبناء خطط نسخ احتياطي واستعادة موثوقة.",
-          b: ["تصميم الجداول والفهارس المركبة", "تحليل الاستعلامات ومعالجة مشكلة N+1", "استراتيجيات النسخ الاحتياطي والتعافي"]
+          d: "تصميم قواعد البيانات، تحسين الاستعلامات، وإدارة النسخ الاحتياطي والاستعادة.",
+          b: ["تصميم الجداول والعلاقات لـ MySQL وOracle", "تحسين استعلامات SQL وتصحيح الأخطاء", "إدارة النسخ الاحتياطي والاستعادة"]
         }
       },
       {
         id: "edtech", ic: "🎓", hot: false,
         en: {
           t: "LMS Moodle & School Management Systems",
-          d: "Moodle upgrades, custom responsive themes, training analytics dashboards, and multi-tenant school platforms.",
-          b: ["Moodle core upgrades & stability tuning", "Custom responsive UI & training KPI dashboards", "Multi-tenant school ERPs & Noor import"]
+          d: "Moodle upgrades, custom responsive themes, training analytics dashboards, and school management systems.",
+          b: ["Moodle LMS upgrades & performance tuning", "Custom responsive themes & analytics dashboards", "School management systems at scale"]
         },
         ar: {
-          t: "منصات التعليم الإلكتروني والمدارس (Moodle & ERP)",
+          t: "منصات Moodle LMS وأنظمة إدارة المدارس",
           d: "ترقية منصات Moodle وتطوير قوالب متجاوبة ولوحات تحليلات تدريب وأنظمة إدارة مدارس.",
-          b: ["ترقية نواة Moodle وتحسين الأداء والاستقرار", "تصميم واجهات متجاوبة ولوحات إحصائيات تدريب", "أنظمة مدارس متعددة المستأجرين وتكامل نور"]
+          b: ["ترقية Moodle وتحسين الأداء والموثوقية", "تصميم قوالب متجاوبة ولوحات تحليلات وإحصائيات", "تطوير أنظمة إدارة المدارس والطلاب"]
         }
       }
     ];
@@ -2555,36 +2502,34 @@
       refCats: {
         backend: { icon: "⚙", en: "Laravel & Backend", ar: "لارافيل والنظم الخلفية" },
         db: { icon: "◈", en: "Databases (MySQL & Oracle)", ar: "قواعد البيانات" },
-        saudi: { icon: "★", en: "Payments & KSA APIs", ar: "المدفوعات والتكامل السعودي" },
-        security: { icon: "⛨", en: "Security & Performance", ar: "الأمان والأداء" }
+        payments: { icon: "★", en: "Payments & APIs", ar: "المدفوعات والـ APIs" },
+        tools: { icon: "⛨", en: "Testing & Deployment", ar: "الاختبار والنشر" }
       },
       references: [
-        { cat: "backend", type: "guide", url: "https://laravel.com/docs/11.x", en: { t: "Laravel Official Documentation", d: "Primary reference for modern PHP backend architecture, queues, Eloquent ORM, and APIs." }, ar: { t: "التوثيق الرسمي لإطار عمل Laravel", d: "المرجع الأساسي لبناء النظم الخلفية والصفوف وواجهات البرمجة الحديثة." } },
-        { cat: "backend", type: "guide", url: "https://tenancyforlaravel.com/docs/v3/introduction", en: { t: "Tenancy for Laravel Guide", d: "Reference blueprint for database-per-tenant isolation and multi-tenant SaaS routing." }, ar: { t: "دليل تعدد المستأجرين في Laravel", d: "مرجع تصميم عزل قواعد البيانات والنطاقات الفرعية لمنصات SaaS." } },
-        { cat: "db", type: "guide", url: "https://dev.mysql.com/doc/refman/8.4/en/optimization.html", en: { t: "MySQL 8 Query & InnoDB Optimization", d: "EXPLAIN execution plans, composite indexing, and InnoDB tuning." }, ar: { t: "دليل تحسين أداء MySQL 8", d: "تحليل خطط التنفيذ (EXPLAIN) والفهارس المركبة وضبط محرك InnoDB." } },
-        { cat: "db", type: "guide", url: "https://docs.oracle.com/en/database/oracle/oracle-database/", en: { t: "Oracle Database Documentation", d: "Official manuals for schema administration, tuning, and backup/recovery." }, ar: { t: "توثيق قواعد بيانات Oracle الرسمي", d: "أدلة إدارة قواعد البيانات والنسخ الاحتياطي والاستعادة." } },
-        { cat: "saudi", type: "api", url: "https://hyperpay.docs.oppwa.com/", en: { t: "HyperPay Developer API Docs", d: "Checkout integration, server-to-server status verification, and payment webhooks." }, ar: { t: "توثيق المطورين لبوابة HyperPay", d: "ربط الدفع الإلكتروني والتحقق من المعاملات والـ Webhooks." } },
-        { cat: "saudi", type: "api", url: "https://zatca.gov.sa/en/E-Invoicing/SystemsDevelopers/Pages/default.aspx", en: { t: "ZATCA Fatoora E-Invoicing Portal", d: "Technical SDK and API specs for Saudi Phase 2 XML invoice integration." }, ar: { t: "بوابة المطورين للفوترة الإلكترونية (زاتكا)", d: "المواصفات التقنية للربط والتكامل وإصدار فواتير XML." } },
-        { cat: "saudi", type: "platform", url: "https://sdaia.gov.sa/en/SDAIA/about/Documents/Personal%20Data%20English%20V2-23April2023-%20Reviewed-.pdf", en: { t: "Saudi Personal Data Protection Law (PDPL)", d: "Data privacy, residency, and governance framework in Saudi Arabia." }, ar: { t: "نظام حماية البيانات الشخصية (سدايا)", d: "الضوابط النظامية لحماية واستضافة بيانات المستخدمين في المملكة." } },
-        { cat: "backend", type: "guide", url: "https://moodledev.io/docs", en: { t: "Moodle LMS Developer Docs", d: "Engineering docs for Moodle core upgrades, plugins, and custom themes." }, ar: { t: "بوابة مطوري Moodle LMS", d: "التوثيق الهندسي الرسمي لترقية النواة وتطوير الإضافات والقوالب." } },
-        { cat: "security", type: "guide", url: "https://owasp.org/API-Security/", en: { t: "OWASP API Security Top 10", d: "Standard checklist for mitigating auth, authorization, and rate-limit threats." }, ar: { t: "معيار OWASP لأمن واجهات API", d: "أهم 10 مخاطر أمنية في واجهات البرمجة وكيفية التحصين ضدها." } },
-        { cat: "security", type: "guide", url: "https://redis.io/docs/latest/", en: { t: "Redis Caching & Queues", d: "High-speed caching, rate-limiting, session storage, and background workers." }, ar: { t: "توثيق Redis للتخزين المؤقت والصفوف", d: "تسريع الاستجابة وتخفيف الضغط على قاعدة البيانات وإدارة المهام." } }
+        { cat: "backend", type: "guide", url: "https://laravel.com/docs", en: { t: "Laravel Official Documentation", d: "Primary reference for PHP/Laravel MVC architecture, Eloquent ORM, middleware, queues/jobs, and RESTful APIs." }, ar: { t: "التوثيق الرسمي لإطار عمل Laravel", d: "المرجع الأساسي لمعمارية Laravel وEloquent ORM وصفوف المهام وواجهات RESTful APIs." } },
+        { cat: "backend", type: "guide", url: "https://tenancyforlaravel.com/docs/v3/introduction", en: { t: "Multi-Tenancy in Laravel Guide", d: "Reference for database-per-tenant isolation and scalable multi-tenant SaaS architecture." }, ar: { t: "دليل تعدد المستأجرين في Laravel", d: "مرجع تصميم عزل قاعدة البيانات لكل مستأجر وهندسة منصات SaaS." } },
+        { cat: "db", type: "guide", url: "https://dev.mysql.com/doc/refman/8.4/en/optimization.html", en: { t: "MySQL Query Optimization Reference", d: "Official documentation for SQL query optimization, indexing, and schema tuning." }, ar: { t: "مرجع تحسين استعلامات MySQL", d: "التوثيق الرسمي لتحسين استعلامات SQL والفهارس وتصميم الجداول." } },
+        { cat: "db", type: "guide", url: "https://docs.oracle.com/en/database/oracle/oracle-database/", en: { t: "Oracle Database Documentation", d: "Official manuals for Oracle database design, administration, and backup/recovery." }, ar: { t: "توثيق قواعد بيانات Oracle الرسمي", d: "الأدلة الرسمية لتصميم وإدارة قواعد بيانات Oracle والنسخ الاحتياطي والاستعادة." } },
+        { cat: "payments", type: "api", url: "https://hyperpay.docs.oppwa.com/", en: { t: "HyperPay Developer API Docs", d: "Online payment gateway integration, transaction verification, and payment webhooks." }, ar: { t: "توثيق المطورين لبوابة HyperPay", d: "ربط بوابة الدفع الإلكتروني والتحقق من المعاملات والـ Webhooks." } },
+        { cat: "backend", type: "guide", url: "https://moodledev.io/docs", en: { t: "Moodle LMS Developer Docs", d: "Engineering documentation for Moodle upgrades, custom responsive themes, and admin reporting." }, ar: { t: "بوابة مطوري Moodle LMS", d: "التوثيق الهندسي الرسمي لترقية Moodle وتطوير القوالب المتجاوبة والتقارير." } },
+        { cat: "tools", type: "platform", url: "https://learning.postman.com/docs/", en: { t: "Postman API Testing & Docs", d: "Documentation for API testing, automated collections, and REST API documentation." }, ar: { t: "توثيق Postman لاختبار الـ APIs", d: "مرجع اختبار واجهات REST APIs وتوثيق نقاط الاتصال." } },
+        { cat: "tools", type: "guide", url: "https://owasp.org/API-Security/", en: { t: "OWASP API Security Top 10", d: "Reference checklist for authentication, authorization, and secure REST API engineering." }, ar: { t: "معيار OWASP لأمن واجهات API", d: "مرجع تأمين المصادقة والصلاحيات وواجهات REST APIs." } }
       ],
       journey: [
-        { en: ["Requirements & Architecture", "Define domain workflows, tenancy isolation model, RBAC roles, and integration contracts."], ar: ["التحليل والمعمارية", "دراسة متطلبات الأعمال، نموذج تعدد المستأجرين، وصلاحيات الأدوار وعقود التكامل."] },
-        { en: ["Database Schema Design", "Normalize tables, plan composite indexes, and define backup & recovery policies."], ar: ["تصميم قواعد البيانات", "تطبيع الجداول وبناء الفهارس المركبة وتحديد سياسات النسخ الاحتياطي والاستعادة."] },
-        { en: ["Backend & API Engineering", "Implement modular Laravel services, RESTful APIs, validation, and background queues."], ar: ["تطوير النواة والـ APIs", "بناء وحدات Laravel نظيفة وواجهات REST موثقة وصفوف مهام خلفية."] },
-        { en: ["Payments & Integrations", "Integrate HyperPay/Mada webhooks, SMS gateways, or external REST/XML services."], ar: ["المدفوعات والتكاملات", "ربط بوابات الدفع (HyperPay/مدى) والـ Webhooks وبوابات الرسائل والأنظمة الخارجية."] },
-        { en: ["Testing & Query Optimization", "Eliminate N+1 queries, run automated/Postman API tests, and harden security."], ar: ["الاختبار وضبط الأداء", "إزالة استعلامات N+1، تنفيذ اختبارات Postman والاختبارات الآلية وتأمين النظام."] },
-        { en: ["Deployment & Maintenance", "Deploy to VPS/cPanel with automated backups, logging, and ongoing support."], ar: ["الإطلاق والدعم", "نشر آمن على الخادم مع نسخ احتياطي يومي ومراقبة الأخطاء والدعم المستمر."] }
+        { en: ["Requirements & System Design", "Analyze business workflows, define multi-tenancy isolation, authorization rules, and API contracts."], ar: ["تحليل المتطلبات وتصميم النظام", "دراسة سير العمل، تحديد نموذج تعدد المستأجرين، وصلاحيات الوصول وعقود الـ APIs."] },
+        { en: ["Database Design & Indexing", "Design normalized MySQL/Oracle schemas, optimize queries, and set backup & recovery plans."], ar: ["تصميم قواعد البيانات", "تصميم جداول MySQL/Oracle وتحسين الاستعلامات وخطط النسخ الاحتياطي والاستعادة."] },
+        { en: ["Laravel Backend & APIs", "Implement modular MVC services, Eloquent ORM, middleware, queues/jobs, and RESTful APIs."], ar: ["تطوير Laravel والـ APIs", "بناء وحدات MVC وEloquent ORM وصفوف المهام (Queues/Jobs) وواجهات RESTful APIs."] },
+        { en: ["Payments & Third-Party APIs", "Integrate HyperPay, webhooks, and external REST/JSON/XML web services."], ar: ["المدفوعات والتكاملات", "ربط HyperPay والـ Webhooks وخدمات الويب الخارجية (REST/JSON/XML)."] },
+        { en: ["Testing & Debugging", "Run Postman API testing, automated testing, query profiling, and code reviews."], ar: ["الاختبار وتصحيح الأخطاء", "تنفيذ اختبارات Postman والاختبارات الآلية وتحسين الأداء ومراجعة الكود."] },
+        { en: ["Deployment & Support", "Deploy to VPS or cPanel with backups, monitoring, and ongoing technical support."], ar: ["النشر والدعم الفني", "النشر على خوادم VPS أو cPanel مع النسخ الاحتياطي والدعم الفني المستمر."] }
       ],
       glossary: [
-        ["Database-per-Tenant", "قاعدة بيانات لكل مستأجر", "Multi-tenant SaaS pattern isolating each organization's data into its own dedicated database schema.", "نمط عزل سحابي يمنح كل منشأة قاعدة بيانات مستقلة لضمان أقصى خصوصية وأمان."],
-        ["RBAC", "صلاحيات الوصول حسب الدور", "Role-Based Access Control restricting actions strictly by organizational role and permission matrix.", "نظام أمني يتحكم بدقة في صلاحيات كل مستخدم وفق دوره الوظيفي داخل النظام."],
-        ["Idempotency", "التكرار الآمن للعمليات", "Ensuring payment webhooks or financial requests execute exactly once even across network retries.", "ضمان عدم تكرار خصم مالي أو قيد محاسبي حتى لو أُعيد إرسال نفس الطلب بسبب الشبكة."],
-        ["N+1 Query Problem", "مشكلة استعلامات N+1", "ORM bottleneck executing a query per row; solved via Eloquent eager loading and proper joins.", "خلل أداء شائع يُعالج بالتحميل المسبق (Eager Loading) والربط الصحيح للجداول."],
-        ["Queues & Workers", "صفوف المهام الخلفية", "Offloading heavy work like notifications, exports, or tenant provisioning to async workers.", "فصل العمليات الثقيلة لتنفيذها بالخلفية دون إبطاء استجابة المستخدم."],
-        ["Audit Logging", "سجل التدقيق", "Immutable chronological log tracking who created, edited, or approved critical ERP/financial records.", "سجل غير قابل للتعديل يوثّق كل عملية مالية أو إدارية ومن قام بها وتوقيتها."]
+        ["Database per Tenant", "قاعدة بيانات لكل مستأجر", "Multi-tenant SaaS pattern isolating each tenant's data into its own dedicated database.", "نمط عزل سحابي يمنح كل مستأجر قاعدة بيانات مستقلة لضمان الخصوصية والتوسع."],
+        ["RBAC & Authorization", "صلاحيات الوصول (RBAC)", "Role-Based Access Control restricting system actions by user role and permission rules.", "آلية تحكم دقيقة تحدد صلاحيات كل مستخدم وفق دوره داخل النظام."],
+        ["Webhooks", "الـ Webhooks", "Automated HTTP callbacks sent by payment gateways like HyperPay or external APIs when events occur.", "إشعارات برمجية فورية ترسلها بوابات الدفع مثل HyperPay أو الأنظمة الخارجية عند تحقق حدث."],
+        ["Query Optimization", "تحسين الاستعلامات", "Tuning SQL queries, joins, and indexes in MySQL/Oracle to improve response times and scalability.", "ضبط استعلامات SQL والفهارس في MySQL وOracle لتسريع الاستجابة ورفع الكفاءة."],
+        ["Queues & Jobs", "صفوف المهام الخلفية", "Processing asynchronous workloads in Laravel background workers without blocking user requests.", "تنفيذ المهام الثقيلة في الخلفية عبر Laravel Queues دون إبطاء استجابة المستخدم."],
+        ["Audit Logging", "سجل التدقيق", "Chronological trail recording user actions across ERP, accounting, and financial operations.", "سجل يوثّق الحركات والعمليات داخل أنظمة ERP والمحاسبة لضمان الشفافية والتتبع."]
       ]
     };
 
@@ -2599,13 +2544,13 @@
         nav_srv: "Services",
         nav_hub: "Tech Hub",
         nav_contact: "Contact",
-        hero_status: "Open to Senior Roles (1-Month Notice) & Advisory · Riyadh, Saudi Arabia",
+        hero_status: "Backend Developer at Data Insight · Riyadh, Saudi Arabia",
         hero_kicker: "Senior Backend Developer · PHP/Laravel · Multi-Tenant SaaS & REST APIs",
         hero_name: "Montasir Tajeldeen",
         typed: [
           "9+ Years Building Laravel Apps, REST APIs & Multi-Tenant SaaS",
           "Creator of Tiger ERP (37 Users, 1,000+ Customers) & School Interactive (15+ Schools)",
-          "HyperPay Payment Integrations & Zero-Touch SaaS Onboarding",
+          "HyperPay Payment Integrations & Automated SaaS Onboarding",
           "MySQL & Oracle Database Design, Optimization & Backup/Recovery"
         ],
         cta_work: "Explore Case Studies",
@@ -2635,23 +2580,20 @@
         cs_overview: "Solution Overview",
         cs_features: "Key Engineering Highlights",
         cs_stack: "Technology Stack",
-        cs_schools: "Live School Subdomains",
         cs_gallery: "Visual Preview",
         cs_similar: "Discuss Similar System",
         cs_copy_link: "Copy Case Link",
-        cs_saip_t: "Registered with Saudi Authority for Intellectual Property (SAIP)",
-        cs_saip_n: "Registration No:",
         ab_k: "Profile & Technical Stack",
         ab_h: "Backend engineering built for multi-tenancy, financial accuracy, and scale.",
         ab_p1: "Senior Backend Developer with 9+ years of hands-on experience (2016–Present) building PHP/Laravel applications, RESTful APIs, ERP/accounting engines, and multi-tenant SaaS platforms across Saudi Arabia and Sudan. Currently developing a multi-tenant real-estate SaaS platform at Data Insight (Sabr Al-Bayanat) in Riyadh.",
-        ab_p2: "I combine deep relational database engineering (MySQL & Oracle, backed by 80h Oracle DBA 11g training) with clean Laravel architecture, automated HyperPay payment flows, and modern AI-assisted development backed by thorough manual code review.",
-        ab_chips: ["Riyadh, Saudi Arabia", "9+ Years Experience", "1-Month Notice Period", "MySQL & Oracle DBA", "HyperPay & REST APIs"],
+        ab_p2: "I combine relational database engineering (MySQL & Oracle, backed by 80h Oracle DBA 11g training) with clean Laravel architecture, HyperPay payment integrations, and AI-assisted development (Copilot, Antigravity, Codex) with code review and manual implementation.",
+        ab_chips: ["Riyadh, Saudi Arabia", "9+ Years Experience", "Multi-Tenant SaaS", "MySQL & Oracle", "HyperPay & REST APIs"],
         exec_tag: "Riyadh · Saudi Arabia",
         exec_role: "Senior Backend Developer | PHP/Laravel",
-        exec_k1: "Experience", exec_v1: "9+ Years (2016–2026)",
+        exec_k1: "Experience", exec_v1: "9+ Years (2016–Present)",
         exec_k2: "Current Employer", exec_v2: "Data Insight (KSA)",
         exec_k3: "Core Focus", exec_v3: "Multi-Tenant SaaS & ERP",
-        exec_k4: "Bachelor's Degree", exec_v4: "B.Sc. in MIS (2015)",
+        exec_k4: "Education", exec_v4: "B.Sc. Business Studies (MIS), 2015",
         skill_groups: [
           { title: "Backend & Architecture", items: ["PHP", "Laravel", "MVC", "RESTful APIs", "Multi-Tenancy", "Database per Tenant", "SaaS Architecture", "Authentication", "Authorization / RBAC", "Middleware", "Eloquent ORM", "Queues / Jobs"] },
           { title: "Databases & Integrations", items: ["MySQL", "Oracle", "SQL", "Database Design", "Query Optimization", "Backup & Recovery", "HyperPay", "Payment Gateways", "Webhooks", "Third-Party APIs"] },
@@ -2729,8 +2671,8 @@
         ],
         edu_h: "Education & Professional Development",
         creds: [
-          { hi: true, k: "Graduated · Nov 2015", h: "B.Sc. in Business Studies (Management Information Systems)", p: "Sudan University of Science and Technology — Khartoum. Foundation in systems analysis, software engineering, and relational databases." },
-          { hi: false, k: "Languages & Communication", h: "Arabic (Native) & English (Professional)", p: "Professional reading/writing and technical speaking for API documentation, architecture reviews, and cross-functional engineering teams." }
+          { hi: true, k: "Graduated · Nov 2015", h: "Bachelor's Degree in Business Studies (Management Information Systems)", p: "Sudan University of Science and Technology – Khartoum, Nov 2015." },
+          { hi: false, k: "Languages", h: "Arabic (Native) & English (Professional)", p: "Arabic: Native | English: Professional reading/writing; technical speaking." }
         ],
         certs: [
           { t: "Artificial Intelligence Bootcamp (35 hours)", o: "Udemy", d: "Aug 2026" },
@@ -2739,22 +2681,15 @@
           { t: "Introduction to VueJS Framework", o: "Codio via Coursera", d: "Apr 2024" },
           { t: "Oracle Database Administrator 11g Training (80 hours)", o: "Kiwi Training Center, Sudan", d: "Sep 2016" }
         ],
-        ts_k: "Verified Endorsements",
-        ts_h: "Feedback From School Interactive Principals",
-        testimonials: [
-          { q: "The primary catalyst for digital transformation for school principals, unifying every required institutional report in one platform.", a: "Mr. Ibrahim Jaber Al-Mashari", r: "Principal, Al-Shaheed School" },
-          { q: "Real-time performance visibility while dramatically reducing day-to-day administrative paperwork.", a: "Dr. Faisal Ali Shar Al Amer", r: "Principal, Ibn Saad Elementary & Intermediate" },
-          { q: "A pioneering experience and a benchmark for responsive interaction with school workflows and administrative decisions.", a: "Mr. Ibrahim Al-Amaish", r: "Principal, Umm Al-Qura School" }
-        ],
         sv_k: "Expertise & Consulting",
         sv_h: "Backend Engineering & SaaS Advisory",
-        sv_p: "Open to senior backend engineering roles in Riyadh (1-month notice period) as well as focused SaaS architecture and ERP consulting engagements.",
+        sv_p: "Based in Riyadh, Saudi Arabia — focused on Laravel backend engineering, multi-tenant SaaS platforms, ERP systems, and payment gateway integrations.",
         sv_btn: "Discuss on WhatsApp",
         sv_hot: "Core Specialty",
-        off_badge: "Riyadh · Open to Senior Roles (1-Month Notice)",
+        off_badge: "Riyadh, Saudi Arabia · Senior Backend Developer",
         off_title: "Senior Backend Developer | PHP/Laravel & Multi-Tenant SaaS",
-        off_sub: "9+ Years in Saudi Arabia & Sudan · Bilingual (Arabic Native / English Professional)",
-        off_desc: "Whether scaling a multi-tenant SaaS platform, architecting an ERP/accounting system, or integrating HyperPay and third-party APIs — I deliver maintainable, production-tested backend systems.",
+        off_sub: "9+ Years in Saudi Arabia & Sudan · Arabic (Native) & English (Professional)",
+        off_desc: "Building maintainable Laravel backend systems, multi-tenant SaaS architectures, ERP & accounting platforms, and HyperPay payment integrations.",
         how: [
           ["Discovery & Blueprint", "Clarify workflows, tenant isolation, and database architecture"],
           ["Schema & Contracts", "Design normalized tables, indexes, and REST API specs"],
@@ -2763,10 +2698,10 @@
         ],
         hb_k: "Interactive Developer Utility",
         hb_h: "Backend & SaaS Architecture Hub",
-        hb_p: "Optional interactive sandbox featuring a SaaS architecture planner, curated official docs (Laravel, MySQL, Oracle, HyperPay, ZATCA), server capacity estimator, and launch checklist.",
+        hb_p: "Optional interactive sandbox featuring a SaaS architecture planner, curated official docs (Laravel, MySQL, Oracle, HyperPay, Moodle, Postman), server capacity estimator, and launch checklist.",
         hb_open_btn: "Open Interactive Architecture Planner & Tools ▾",
         hb_close_btn: "Hide Engineering Hub ▴",
-        hb_search: "Search: Laravel, Oracle, HyperPay, ZATCA, Multi-Tenancy...",
+        hb_search: "Search: Laravel, MySQL, Oracle, HyperPay, Multi-Tenancy...",
         hb_search_lbl: "Search technical references and glossary",
         tb_assist: "✦ Architecture Planner", tb_links: "Tech Library", tb_journey: "Delivery Lifecycle", tb_tools: "Calculators", tb_gloss: "Glossary", tb_saved: "Saved ★",
         all: "All", open: "Open", copied: "Copied to clipboard", noResult: "No matching results — try another keyword.",
@@ -2774,24 +2709,24 @@
         as_p: "Select four parameters to generate a tailored Laravel architecture recommendation and readiness checklist.",
         as_ksa: "Inside Saudi Arabia", as_abroad: "International / Remote",
         as_type: "System Type", as_scale: "Expected User Scale", as_tenancy: "Data Tenancy Model", as_ints: "Required Integrations",
-        as_types: { saas: "Multi-Tenant SaaS Platform", erp: "ERP & Accounting System", edtech: "School ERP / Moodle LMS", ecom: "E-Commerce & Payment Platform" },
+        as_types: { saas: "Multi-Tenant SaaS Platform", erp: "ERP & Accounting System", edtech: "School ERP / Moodle LMS", ecom: "Automated Service & Payment Platform" },
         as_scales: { sm: "Up to 2,000 Users", md: "2,000 – 25,000 Users", lg: "25,000+ Users (High Concurrency)" },
         as_tens: { isolated: "Database per Tenant (Full Isolation)", shared: "Shared DB with Tenant Scoping", single: "Single-Tenant Enterprise System" },
-        as_int_opts: { hyperpay: "HyperPay / Mada", zatca: "ZATCA E-Invoicing", sms: "SMS & WhatsApp", oracle: "Oracle Database" },
+        as_int_opts: { hyperpay: "HyperPay Payments", webhooks: "Webhooks & REST APIs", queues: "Queues & Background Jobs", oracle: "Oracle Database" },
         ao_title: "Recommended Architecture Blueprint",
-        ao_metrics: ["Recommended Pattern", "Database & Cache", "Estimated MVP"],
+        ao_metrics: ["Recommended Pattern", "Database & Runtime", "Estimated MVP"],
         ao_refs: "Relevant Official Docs & Standards",
         ao_check: "Pre-Launch Engineering Checklist",
         ao_score: (a, b) => `${a} of ${b} verified`,
         ao_hint: "Check completed items; open items are included automatically if you share the brief.",
         ao_req: "Discuss Blueprint on WhatsApp", ao_copy: "Copy Blueprint", ao_print: "Print Blueprint",
         ao_chk: [
-          "Finalize tenant isolation model and RBAC permission matrix",
-          "Enforce HTTPS/TLS encryption and data privacy compliance (PDPL)",
-          "Profile slow SQL queries, add composite indexes, and remove N+1 queries",
-          "Move notifications, PDFs, and webhooks to background Queue workers",
-          "Configure automated daily backups with tested restore procedures",
-          "Document REST APIs in Postman/OpenAPI and enforce rate limiting"
+          "Finalize tenant isolation model and authorization / RBAC matrix",
+          "Enforce HTTPS/TLS encryption and strict input validation",
+          "Optimize slow SQL queries and add appropriate database indexes",
+          "Move background workloads and webhooks to Laravel Queues/Jobs",
+          "Configure automated daily backups with tested recovery procedures",
+          "Document REST APIs in Postman and run automated API tests"
         ],
         t1_h: "Server & Database Capacity Estimator",
         t1_p: "Estimate daily API throughput and annual storage growth.",
@@ -2799,21 +2734,21 @@
         c_daily: "Daily Requests", c_rps: "Peak Throughput (RPS)", c_db: "Annual DB Growth", c_tier: "Suggested Tier",
         t2_h: "Production Launch Checklist", t2_p: "Saved locally in your browser.", t2_reset: "Reset",
         chk: [
-          "Enforce SSL/TLS certificates and HSTS",
-          "Verify RBAC permissions and strict server-side validation",
-          "Inspect queries with EXPLAIN and index foreign/search columns",
-          "Enable Redis caching for hot reads and sessions",
-          "Run supervised queue workers for async jobs and webhooks",
-          "Apply API rate limiting on auth and public endpoints",
-          "Automate encrypted daily off-site backups",
-          "Enable structured error logging and uptime monitoring"
+          "Enforce SSL/TLS certificates and secure HTTPS configuration",
+          "Verify authentication, authorization, and server-side validation",
+          "Review SQL queries and index key relational columns",
+          "Verify Laravel Queues/Jobs and webhook handlers",
+          "Run Postman API tests and automated test suites",
+          "Configure automated database backups and recovery drills",
+          "Verify VPS/cPanel deployment settings and environment variables",
+          "Enable error logging and uptime monitoring"
         ],
         t3_h: "Throughput & SLA Converter", t3_v: "Value", t3_t: "Conversion",
         sv_empty: "Click ★ on any reference in the Tech Library to bookmark it here.",
         hb_disc: "Curated collection of official documentation and practical backend estimation tools.",
         ct_k: "Let's Connect",
         ct_h: "Discussing a Senior Backend Role or SaaS Project?",
-        ct_p: "Based in Riyadh, Saudi Arabia. Currently employed at Data Insight (1-month notice period) and open to senior engineering opportunities and selected technical consultations.",
+        ct_p: "Based in Riyadh, Saudi Arabia — Senior Backend Developer (PHP/Laravel, Multi-Tenant SaaS & REST APIs) with 9+ years of experience.",
         qf_name_lbl: "Name / Organization", qf_name: "Your name or company",
         qf_srv_lbl: "Topic", qf_any: "Senior Role / Technical Consultation",
         qf_city_lbl: "City", qf_city: "e.g. Riyadh",
@@ -2838,7 +2773,7 @@
         nav_srv: "الخدمات",
         nav_hub: "المرجع التقني",
         nav_contact: "تواصل",
-        hero_status: "متاح للفرص القيادية (فترة إشعار شهر) والاستشارات · الرياض، السعودية",
+        hero_status: "مطور نظم خلفية في سبر البيانات (Data Insight) · الرياض، السعودية",
         hero_kicker: "مطور نظم خلفية أول · PHP/Laravel · منصات SaaS وواجهات REST APIs",
         hero_name: "منتصر تاج الدين",
         typed: [
@@ -2874,23 +2809,20 @@
         cs_overview: "نظرة عامة على الحل",
         cs_features: "أبرز المزايا والحلول الهندسية",
         cs_stack: "التقنيات المستخدمة",
-        cs_schools: "نطاقات المدارس الحية",
         cs_gallery: "لقطات توضيحية",
         cs_similar: "ناقش نظاماً مشابهاً",
         cs_copy_link: "نسخ رابط الدراسة",
-        cs_saip_t: "مسجل رسمياً بالهيئة السعودية للملكية الفكرية (SAIP)",
-        cs_saip_n: "رقم التسجيل:",
         ab_k: "النبذة والمهارات التقنية",
         ab_h: "هندسة نظم خلفية مصممة لتعدد المستأجرين، والدقة المحاسبية، وقابلية التوسع.",
         ab_p1: "مطور نظم خلفية أول بخبرة عملية تتجاوز 9 سنوات (2016–الآن) في بناء تطبيقات PHP/Laravel وواجهات RESTful APIs وأنظمة ERP والمحاسبة ومنصات SaaS متعددة المستأجرين في المملكة العربية السعودية والسودان. أعمل حالياً على تطوير منصة SaaS عقارية في شركة سبر البيانات (Data Insight) بالرياض.",
-        ab_p2: "أجمع بين الخبرة العملية في تصميم وضبط قواعد بيانات MySQL وOracle (مدعومة بتدريب Oracle DBA 11g بواقع 80 ساعة) وبين معمارية Laravel النظيفة وتكامل مدفوعات HyperPay، مع توظيف أدوات التطوير بالذكاء الاصطناعي بمراجعة وتنفيذ برمجي دقيق.",
-        ab_chips: ["الرياض، السعودية", "+9 سنوات خبرة", "فترة إشعار شهر", "خبرة MySQL وOracle", "HyperPay وREST APIs"],
+        ab_p2: "أجمع بين الخبرة العملية في تصميم وضبط قواعد بيانات MySQL وOracle (مدعومة بتدريب Oracle DBA 11g بواقع 80 ساعة) وبين معمارية Laravel وتكامل مدفوعات HyperPay، مع استخدام أدوات التطوير بالذكاء الاصطناعي (Copilot وAntigravity وCodex) مع مراجعة الكود والتنفيذ اليدوي.",
+        ab_chips: ["الرياض، السعودية", "+9 سنوات خبرة", "منصات SaaS متعددة المستأجرين", "MySQL وOracle", "HyperPay وREST APIs"],
         exec_tag: "الرياض · السعودية",
         exec_role: "مطور نظم خلفية أول | PHP/Laravel",
-        exec_k1: "الخبرة العملية", exec_v1: "+9 سنوات (2016–2026)",
+        exec_k1: "الخبرة العملية", exec_v1: "+9 سنوات (2016–الآن)",
         exec_k2: "الجهة الحالية", exec_v2: "شركة سبر البيانات (Data Insight)",
         exec_k3: "التخصص الأساسي", exec_v3: "منصات SaaS وERP",
-        exec_k4: "الدرجة الجامعية", exec_v4: "بكالوريوس نظم معلومات (2015)",
+        exec_k4: "المؤهل الجامعي", exec_v4: "بكالوريوس الدراسات التجارية (MIS)، 2015",
         skill_groups: [
           { title: "النظم الخلفية والمعمارية", items: ["PHP", "Laravel", "MVC", "RESTful APIs", "Multi-Tenancy", "Database per Tenant", "SaaS Architecture", "Authentication", "RBAC", "Middleware", "Eloquent ORM", "Queues / Jobs"] },
           { title: "قواعد البيانات والتكاملات", items: ["MySQL", "Oracle", "SQL", "Database Design", "Query Optimization", "Backup & Recovery", "HyperPay", "Payment Gateways", "Webhooks", "Third-Party APIs"] },
@@ -2968,8 +2900,8 @@
         ],
         edu_h: "المؤهلات الأكاديمية والدورات التدريبية",
         creds: [
-          { hi: true, k: "تخرج · نوفمبر 2015", h: "بكالوريوس الدراسات التجارية (نظم المعلومات الإدارية)", p: "جامعة السودان للعلوم والتكنولوجيا — الخرطوم. أساس أكاديمي يجمع بين تحليل النظم وهندسة البرمجيات وقواعد البيانات." },
-          { hi: false, k: "اللغات والتواصل التقني", h: "العربية (اللغة الأم) والإنجليزية (مهني)", p: "إتقان القراءة والكتابة المهنية والتحدث التقني لتوثيق الواجهات البرمجية ومراجعة المعمارية والعمل ضمن الفرق الهندسية." }
+          { hi: true, k: "تخرج · نوفمبر 2015", h: "بكالوريوس الدراسات التجارية (نظم المعلومات الإدارية)", p: "جامعة السودان للعلوم والتكنولوجيا — الخرطوم، نوفمبر 2015." },
+          { hi: false, k: "اللغات", h: "العربية (اللغة الأم) والإنجليزية (مهني)", p: "العربية: اللغة الأم | الإنجليزية: قراءة وكتابة مهنية وتحدث تقني." }
         ],
         certs: [
           { t: "معسكر الذكاء الاصطناعي (35 ساعة)", o: "Udemy", d: "أغسطس 2026" },
@@ -2978,22 +2910,15 @@
           { t: "مقدمة في إطار عمل VueJS", o: "Codio عبر Coursera", d: "أبريل 2024" },
           { t: "تدريب إدارة قواعد بيانات أوراكل 11g (80 ساعة)", o: "مركز Kiwi للتدريب، السودان", d: "سبتمبر 2016" }
         ],
-        ts_k: "توصيات وشهادات موثقة",
-        ts_h: "آراء مدراء المدارس حول «المدرسة التفاعلية»",
-        testimonials: [
-          { q: "الداعم الأول للمدير في عملية التحول الرقمي؛ نظام يجمع شتات التقارير التي يحتاجها مدير أو مديرة المدرسة في مكان واحد.", a: "أ. إبراهيم جابر المسهري", r: "مدير مدرسة الشهيد" },
-          { q: "متابعة فورية ودقيقة للأداء المدرسي مع تقليل الاعتماد على المعاملات الورقية اليومية.", a: "د. فيصل علي شار آل عامر", r: "مدير ابتدائية ومتوسطة ابن سعد" },
-          { q: "تجربة رائدة وعلامة فارقة ومميزة في التفاعل المباشر مع القرارات والأنظمة المدرسية.", a: "أ. إبراهيم آل عميش", r: "مدير مدرسة أم القرى لتحفيظ القرآن الكريم" }
-        ],
         sv_k: "مجالات الخبرة والاستشارات",
         sv_h: "هندسة النظم الخلفية واستشارات منصات SaaS",
-        sv_p: "متاح لفرص هندسة النظم الخلفية القيادية في الرياض (بفترة إشعار شهر) وللاستشارات التقنية وبناء منصات SaaS وأنظمة ERP.",
+        sv_p: "مقيم في الرياض، السعودية — متخصص في هندسة النظم الخلفية بـ Laravel، ومنصات SaaS متعددة المستأجرين، وأنظمة ERP، وتكامل بوابات الدفع.",
         sv_btn: "تواصل عبر واتساب",
         sv_hot: "تخصص رئيسي",
-        off_badge: "الرياض · متاح للفرص القيادية (فترة إشعار شهر)",
+        off_badge: "الرياض، السعودية · مطور نظم خلفية أول",
         off_title: "مطور نظم خلفية أول | PHP/Laravel ومنصات SaaS",
         off_sub: "+9 سنوات خبرة في السعودية والسودان · العربية (اللغة الأم) والإنجليزية (مهني)",
-        off_desc: "سواء لبناء منصة SaaS متعددة المستأجرين، أو نظام ERP ومحاسبة دقيق، أو تكامل بوابات الدفع HyperPay — أقدم أنظمة خلفية مستقرة وسهلة الصيانة.",
+        off_desc: "تطوير أنظمة Laravel خلفية مستقرة، ومنصات SaaS متعددة المستأجرين، وأنظمة ERP ومحاسبة، وتكامل بوابات الدفع HyperPay.",
         how: [
           ["التحليل والمعمارية", "تحديد سير العمل ونموذج العزل وهيكلة قاعدة البيانات"],
           ["قواعد البيانات والـ APIs", "تصميم الجداول والفهارس وتوثيق واجهات التكامل"],
@@ -3002,10 +2927,10 @@
         ],
         hb_k: "أداة تفاعلية للمهندسين",
         hb_h: "المرجع الهندسي للـ Backend ومنصات SaaS",
-        hb_p: "قسم اختياري قابل للفتح يضم مخطط معمارية فوري، ومكتبة روابط رسمية لـ Laravel وMySQL وOracle وHyperPay وزاتكا، وحاسبات السعة والتوافر.",
+        hb_p: "قسم اختياري قابل للفتح يضم مخطط معمارية فوري، ومكتبة روابط رسمية لـ Laravel وMySQL وOracle وHyperPay وMoodle وPostman، وحاسبات السعة والتوافر.",
         hb_open_btn: "فتح مخطط المعمارية والأدوات الهندسية ▾",
         hb_close_btn: "إخفاء المرجع التقني ▴",
-        hb_search: "ابحث: Laravel، Oracle، HyperPay، زاتكا، Multi-Tenancy...",
+        hb_search: "ابحث: Laravel، MySQL، Oracle، HyperPay، Multi-Tenancy...",
         hb_search_lbl: "ابحث في المراجع التقنية والقاموس",
         tb_assist: "✦ مخطط المعمارية", tb_links: "المكتبة التقنية", tb_journey: "رحلة البناء", tb_tools: "الحاسبات", tb_gloss: "القاموس", tb_saved: "المحفوظات ★",
         all: "الكل", open: "فتح", copied: "تم النسخ بنجاح", noResult: "لا توجد نتائج مطابقة — جرّب كلمة أخرى.",
@@ -3013,24 +2938,24 @@
         as_p: "اختر 4 معطيات لتوليد توصية معمارية مناسبة وقائمة فحص للجاهزية.",
         as_ksa: "داخل المملكة العربية السعودية", as_abroad: "دولي / عن بُعد",
         as_type: "نوع المنظومة", as_scale: "حجم المستخدمين المتوقع", as_tenancy: "نموذج استضافة البيانات", as_ints: "التكاملات المطلوبة",
-        as_types: { saas: "منصة SaaS متعددة المستأجرين", erp: "نظام ERP ومحاسبة", edtech: "إدارة مدارس / Moodle LMS", ecom: "تجارة إلكترونية ومدفوعات" },
+        as_types: { saas: "منصة SaaS متعددة المستأجرين", erp: "نظام ERP ومحاسبة", edtech: "إدارة مدارس / Moodle LMS", ecom: "منصة خدمات ومدفوعات آلية" },
         as_scales: { sm: "حتى 2,000 مستخدم", md: "2,000 – 25,000 مستخدم", lg: "أكثر من 25,000 مستخدم" },
         as_tens: { isolated: "قاعدة بيانات لكل مستأجر (عزل كامل)", shared: "قاعدة بيانات مشتركة بعزل برمجي", single: "منظومة أحادية المستأجر" },
-        as_int_opts: { hyperpay: "HyperPay / مدى", zatca: "الفوترة الإلكترونية (زاتكا)", sms: "الرسائل وواتساب", oracle: "قواعد بيانات Oracle" },
+        as_int_opts: { hyperpay: "مدفوعات HyperPay", webhooks: "Webhooks وREST APIs", queues: "Queues وصفوف المهام", oracle: "قواعد بيانات Oracle" },
         ao_title: "التوصية المعمارية المقترحة",
-        ao_metrics: ["النمط المقترح", "قاعدة البيانات والذاكرة", "المدة التقديرية للنسخة الأولى"],
+        ao_metrics: ["النمط المقترح", "قاعدة البيانات والتشغيل", "المدة التقديرية للنسخة الأولى"],
         ao_refs: "التوثيقات الرسمية المرتبطة بحالتك",
         ao_check: "قائمة فحص الجاهزية قبل الإطلاق",
         ao_score: (a, b) => `مكتمل ${a} من ${b}`,
         ao_hint: "علّم على البنود الجاهزة؛ البنود المتبقية تُضاف تلقائياً عند المشاركة.",
         ao_req: "ناقش المخطط عبر واتساب", ao_copy: "نسخ المخطط", ao_print: "طباعة المخطط",
         ao_chk: [
-          "اعتماد نموذج عزل البيانات ومصفوفة صلاحيات RBAC",
-          "تطبيق تشفير HTTPS وامتثال حماية البيانات (PDPL)",
-          "فحص الاستعلامات البطيئة وإضافة الفهارس المركبة ومعالجة N+1",
-          "نقل التنبيهات والـ PDF والـ Webhooks إلى صفوف المهام (Queues)",
+          "اعتماد نموذج عزل البيانات ومصفوفة الصلاحيات (RBAC)",
+          "تطبيق تشفير HTTPS والتحقق الصارم من المدخلات",
+          "تحسين استعلامات SQL البطيئة وإضافة الفهارس المناسبة",
+          "نقل المهام الخلفية والـ Webhooks إلى Laravel Queues/Jobs",
           "تفعيل النسخ الاحتياطي اليومي التلقائي واختبار الاستعادة",
-          "توثيق واجهات REST في Postman وتفعيل Rate Limiting"
+          "توثيق واجهات REST في Postman وتشغيل اختبارات الـ API"
         ],
         t1_h: "حاسبة سعة الخادم وقواعد البيانات",
         t1_p: "قدّر الطلبات اليومية ونمو قاعدة البيانات السنوي.",
@@ -3038,21 +2963,21 @@
         c_daily: "الطلبات اليومية", c_rps: "ذروة الطلبات / ثانية", c_db: "النمو السنوي", c_tier: "الخادم المقترح",
         t2_h: "قائمة تدقيق الإطلاق الإنتاجي", t2_p: "تُحفظ تلقائياً في متصفحك.", t2_reset: "إعادة تعيين",
         chk: [
-          "تفعيل SSL/TLS وHSTS",
-          "مراجعة صلاحيات RBAC والتحقق الصارم من المدخلات",
-          "فحص الاستعلامات بـ EXPLAIN وفهرسة الأعمدة الأساسية",
-          "تفعيل Redis للتخزين المؤقت والجلسات",
-          "تشغيل ومراقبة Queues للعمليات الخلفية والـ Webhooks",
-          "تطبيق Rate Limiting على نقاط المصادقة والـ API",
-          "أتمتة النسخ الاحتياطي اليومي المشفر خارج الخادم",
-          "تفعيل سجلات الأخطاء ومراقبة التوافر اللحظي"
+          "تفعيل شهادات SSL/TLS وإعدادات HTTPS الآمنة",
+          "مراجعة المصادقة والصلاحيات والتحقق البرمجي من المدخلات",
+          "مراجعة استعلامات SQL وفهرسة الأعمدة الأساسية",
+          "اختبار صفوف المهام الخلفية (Queues/Jobs) ومعالجات Webhooks",
+          "تشغيل اختبارات Postman والاختبارات الآلية",
+          "أتمتة النسخ الاحتياطي لقواعد البيانات وتجربة الاستعادة",
+          "مراجعة إعدادات النشر على VPS/cPanel ومتغيرات البيئة",
+          "تفعيل سجلات الأخطاء ومراقبة التوافر"
         ],
         t3_h: "محوّل الأداء والتوافر (SLA)", t3_v: "القيمة", t3_t: "نوع الحساب",
         sv_empty: "اضغط ★ على أي مرجع في المكتبة التقنية لحفظه هنا.",
         hb_disc: "تجميع مفتوح لأهم التوثيقات الرسمية وأدوات التقدير الهندسي العملية.",
         ct_k: "تواصل معي",
         ct_h: "هل تبحث عن مطور Backend أول أو بناء منصة SaaS؟",
-        ct_p: "مقيم في الرياض، المملكة العربية السعودية. أعمل حالياً في شركة سبر البيانات (فترة إشعار شهر) ومتاح للفرص القيادية والاستشارات التقنية المختارة.",
+        ct_p: "مقيم في الرياض، المملكة العربية السعودية — مطور نظم خلفية أول (PHP/Laravel ومنصات SaaS وواجهات REST APIs) بخبرة تتجاوز 9 سنوات.",
         qf_name_lbl: "الاسم / الجهة", qf_name: "الاسم الكريم أو اسم الشركة",
         qf_srv_lbl: "الموضوع", qf_any: "فرصة وظيفية / استشارة تقنية",
         qf_city_lbl: "المدينة", qf_city: "مثال: الرياض",
@@ -3398,7 +3323,6 @@
       const row = (k, v) => v ? `<div><dt>${t(k)}</dt><dd>${v}</dd></div>` : "";
       $("#csInfo").innerHTML = `
         <em class="alt-t">${L === "ar" ? cp.en.title : cp.ar.title}</em>
-        ${cp.saip ? `<div class="cs-saip"><b>✦ ${t("cs_saip_t")}</b><code>${t("cs_saip_n")} ${cp.saip}</code></div>` : ""}
         <dl>
           ${row("m_client", d.client)}
           ${row("m_loc", d.location)}
@@ -3430,13 +3354,6 @@
           <h2>${t("cs_features")}</h2>
           <div class="cs-feats">${d.features.map(f => `<div class="cs-feat"><i>✓</i><span>${f}</span></div>`).join("")}</div>
         </div>
-        ${d.schools ? `
-          <div class="cs-block">
-            <h2>${t("cs_schools")}</h2>
-            <div class="cs-schools">
-              ${d.schools.map(s => `<a class="cs-school" href="${s.url}" target="_blank" rel="noopener"><span>● ${s.name}</span><small>${s.sub} ↗</small></a>`).join("")}
-            </div>
-          </div>` : ""}
         <div class="cs-block">
           <h2>${t("cs_stack")}</h2>
           <div class="cs-stack">${cp.stack.map(s => `<span>${s}</span>`).join("")}</div>
@@ -3484,7 +3401,7 @@
     $("#lbPrev").addEventListener("click", () => { lbI = (lbI - 1 + lbList.length) % lbList.length; showLb(); });
     $("#lbNext").addEventListener("click", () => { lbI = (lbI + 1) % lbList.length; showLb(); });
 
-    /* ---------------- Timeline, Education, Certifications & Testimonials ---------------- */
+    /* ---------------- Timeline, Education & Certifications ---------------- */
     function renderTimeline() {
       let last = "";
       $("#timeline").innerHTML = t("jobs").map(j => {
@@ -3512,12 +3429,6 @@
           <b>${c.t}</b>
           <span>${c.o}</span>
         </div>`).join("");
-
-      $("#testiGrid").innerHTML = t("testimonials").map(item => `
-        <figure class="testi-card">
-          <blockquote>"${item.q}"</blockquote>
-          <footer><b>${item.a}</b><span>${item.r}</span></footer>
-        </figure>`).join("");
     }
 
     /* ---------------- Services ---------------- */
@@ -3568,7 +3479,7 @@
       updateHubToggleLabel();
     });
 
-    let asState = store.get("asState", { where: "ksa", type: "saas", scale: "md", tenancy: "isolated", ints: ["hyperpay", "zatca"] });
+    let asState = store.get("asState", { where: "ksa", type: "saas", scale: "md", tenancy: "isolated", ints: ["hyperpay", "webhooks"] });
     let asChk = store.get("asChk", []);
     function asInit() {
       $("#asType").innerHTML = Object.entries(t("as_types")).map(([k, v]) => `<option value="${k}">${v}</option>`).join("");
@@ -3597,15 +3508,13 @@
       store.set("asState", asState);
       $$("#asWhere button").forEach(b => b.classList.toggle("on", b.dataset.v === asState.where));
       const pat = asState.tenancy === "isolated" ? "DB-per-Tenant SaaS" : asState.tenancy === "shared" ? "Scoped Modular" : "Enterprise Monolith";
-      const db = asState.ints.includes("oracle") ? "Oracle + Redis" : "MySQL 8 + Redis";
+      const db = asState.ints.includes("oracle") ? "Oracle + Laravel Queues" : "MySQL + Laravel Queues";
       const mvp = asState.scale === "lg" ? (L === "ar" ? "10–14 أسبوعاً" : "10–14 Weeks") : asState.scale === "md" ? (L === "ar" ? "6–10 أسابيع" : "6–10 Weeks") : (L === "ar" ? "4–6 أسابيع" : "4–6 Weeks");
-      const refIdx = new Set([0, 8, 9]);
+      const refIdx = new Set([0, 6, 7]);
       if (asState.tenancy !== "single") refIdx.add(1);
       if (asState.ints.includes("oracle")) refIdx.add(3); else refIdx.add(2);
       if (asState.ints.includes("hyperpay")) refIdx.add(4);
-      if (asState.ints.includes("zatca")) refIdx.add(5);
-      if (asState.where === "ksa") refIdx.add(6);
-      if (asState.type === "edtech") refIdx.add(7);
+      if (asState.type === "edtech") refIdx.add(5);
       const refs = [...refIdx].map(i => HUB.references[i]).filter(Boolean);
       const items = t("ao_chk"), done = items.filter((_, i) => asChk.includes(i)).length;
       const mLabels = t("ao_metrics");
@@ -3717,7 +3626,7 @@
     function calcCap() {
       const u = +$("#c_users").value || 0, r = +$("#c_req").value || 0, kb = +$("#c_kb").value || 0;
       const daily = u * r, peakRps = (daily / 86400) * 6, annualGb = (daily * 365 * kb) / (1024 * 1024) * 0.25;
-      const tier = peakRps > 120 ? "Cluster + Load Balancer" : peakRps > 30 ? "8 vCPU · 16GB RAM + Redis" : "4 vCPU · 8GB RAM + Redis";
+      const tier = peakRps > 120 ? "Scaled VPS + Load Balancer" : peakRps > 30 ? "8 vCPU · 16GB RAM (VPS)" : "4 vCPU · 8GB RAM (VPS)";
       $("#c_out").innerHTML = `
         <div><span>${t("c_daily")}</span><b>${daily.toLocaleString("en-US")}</b></div>
         <div><span>${t("c_rps")}</span><b>${peakRps.toFixed(1)} req/s</b></div>
