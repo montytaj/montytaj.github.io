@@ -1612,6 +1612,7 @@
         <div class="footer-links">
           <a href="https://system.tiger-sd.com/" target="_blank" rel="noopener">Tiger ERP ↗</a>
           <a href="https://school-interactive.com/" target="_blank" rel="noopener">School Interactive ↗</a>
+          <a href="https://sakanjewel.com/" target="_blank" rel="noopener">Jewel Homes ↗</a>
           <a href="https://noorspareparts.com/" target="_blank" rel="noopener">Noor Spare Parts ↗</a>
           <a href="https://shnabasurveying.com/" target="_blank" rel="noopener">Shnaba Surveying ↗</a>
           <a href="https://github.com/montytaj" target="_blank" rel="noopener">GitHub ↗</a>
@@ -1691,6 +1692,7 @@
           <ul>
             <li>Built the Noor Spare Parts bilingual corporate showcase website end-to-end in Laravel (noorspareparts.com) with WhatsApp channels.</li>
             <li>Built the Shnaba Surveying landing page using HTML, CSS, JavaScript, and Bootstrap (shnabasurveying.com).</li>
+            <li>Built Jewel Homes (مساكن جويل) end-to-end in Laravel with an admin dashboard for managing housing units, services, photos, and FAQs (sakanjewel.com).</li>
           </ul>
         </div>
         <div class="cv-job">
@@ -1735,6 +1737,7 @@
           <li><strong>Tiger ERP &amp; Accounting (system.tiger-sd.com):</strong> Full-stack Laravel ERP covering POS, sales, purchases, multi-unit warehouses, 5-level chart of accounts, automated journal entries, multi-currency finance, RBAC, audit logging — 37 active users serving 1,000+ customers.</li>
           <li><strong>School Interactive (school-interactive.com):</strong> Multi-tenant student management system serving 15+ schools, 25+ features, and 5,000+ students (SAIP Reg: 24-12-15547106).</li>
           <li><strong>Printed &amp; Laweh:</strong> Automated printing/translation platform and end-to-end legal services portal, both integrated with HyperPay online payments.</li>
+          <li><strong>Jewel Homes (sakanjewel.com):</strong> Furnished housing website for female students and employees in Jeddah, built end-to-end in Laravel with a full admin dashboard.</li>
         </ul>
 
         <h3>Education &amp; Certifications</h3>
@@ -2202,8 +2205,62 @@
         }
       },
       {
-        id: "noor-spare-parts",
+        id: "jewel-homes",
         n: "08",
+        cat: "web",
+        tier: "B",
+        featured: false,
+        year: "Jun – Dec 2025",
+        live_url: "https://sakanjewel.com/",
+        images: [
+          { s: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1400&q=85", t: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80" },
+          { s: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1400&q=85", t: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=80" }
+        ],
+        stack: ["Laravel", "PHP", "MySQL", "Blade", "Bootstrap", "Admin Dashboard", "Media Management"],
+        arch: [
+          { tag: "PUBLIC", label: "Housing Portal", sub: "Units, Photos & FAQs" },
+          { tag: "ADMIN", label: "Laravel Dashboard", sub: "Units & Services CMS" },
+          { tag: "STORAGE", label: "MySQL + Media", sub: "Listings & Galleries" },
+          { tag: "LIVE", label: "Production Host", sub: "sakanjewel.com" }
+        ],
+        en: {
+          title: "Jewel Homes — Furnished Housing Platform",
+          type: "Real Estate & CMS Platform • Laravel",
+          client: "Jewel Homes (مساكن جويل)",
+          location: "Jeddah, Saudi Arabia",
+          scope: "End-to-End Laravel Build & Full Admin Dashboard",
+          kpiBadge: "Live Laravel + Admin CMS",
+          kpis: [["Laravel", "End-to-End Build"], ["Full CMS", "Admin Dashboard"], ["Live", "sakanjewel.com"]],
+          problem: "Jewel Homes needed a dedicated online platform showcasing furnished housing units for female students and employees in Jeddah, with a simple dashboard to manage listings, photos, services, and FAQs.",
+          role: "Built and deployed the entire Laravel application end-to-end, including the public housing showcase and a full administrative dashboard for managing units, services, galleries, and FAQs.",
+          summary: "A furnished housing website for female students and employees in Jeddah, built end-to-end in Laravel with a complete admin dashboard for managing housing units, services, photos, and FAQs.",
+          features: [
+            "Dedicated admin dashboard for creating and updating housing units, services, photo galleries, and FAQs.",
+            "Clean, responsive resident-facing website tailored for female students and employees in Jeddah.",
+            "Structured Laravel & MySQL backend deployed live in production at sakanjewel.com."
+          ]
+        },
+        ar: {
+          title: "مساكن جويل (Jewel Homes) — منصة السكن المفروش",
+          type: "منصة عقارية ولوحة إدارة • Laravel",
+          client: "مساكن جويل (Jewel Homes)",
+          location: "جدة، المملكة العربية السعودية",
+          scope: "بناء متكامل بـ Laravel مع لوحة تحكم إدارية شاملة",
+          kpiBadge: "موقع حي + لوحة تحكم",
+          kpis: [["Laravel", "بناء متكامل"], ["لوحة إدارة", "إدارة الوحدات والصور"], ["حيّ", "sakanjewel.com"]],
+          problem: "احتاجت «مساكن جويل» إلى منصة رقمية متخصصة لعرض الوحدات السكنية المفروشة للطالبات والموظفات في جدة مع لوحة تحكم سهلة لإدارة الوحدات والصور والخدمات والأسئلة الشائعة.",
+          role: "بناء ونشر المنصة بالكامل بـ Laravel شاملة واجهة العرض للزوار ولوحة تحكم إدارية متكاملة لإدارة الوحدات والخدمات والصور والأسئلة الشائعة.",
+          summary: "موقع سكن مفروش للطالبات والموظفات في جدة، مبني بالكامل بـ Laravel مع لوحة تحكم شاملة لإدارة الوحدات السكنية والخدمات والصور والأسئلة الشائعة.",
+          features: [
+            "لوحة تحكم إدارية متكاملة لإدارة الوحدات السكنية، الخدمات، معارض الصور، والأسئلة الشائعة.",
+            "واجهة عرض متجاوبة ومنظمة تناسب الطالبات والموظفات الباحثات عن سكن مفروش في جدة.",
+            "نواة خلفية بـ Laravel وMySQL منشورة حياً على النطاق sakanjewel.com."
+          ]
+        }
+      },
+      {
+        id: "noor-spare-parts",
+        n: "09",
         cat: "web",
         tier: "B",
         featured: false,
@@ -2256,7 +2313,7 @@
       },
       {
         id: "shnaba-surveying",
-        n: "09",
+        n: "10",
         cat: "web",
         tier: "B",
         featured: false,
@@ -2309,7 +2366,7 @@
       },
       {
         id: "mod-institutional",
-        n: "10",
+        n: "11",
         cat: "gov",
         tier: "B",
         featured: false,
@@ -2361,7 +2418,7 @@
       },
       {
         id: "madrsaty-erp",
-        n: "11",
+        n: "12",
         cat: "lms",
         tier: "B",
         featured: false,
@@ -2620,7 +2677,8 @@
             c: "sa", d: "Jun 2025 — Dec 2025", h: "Freelance Web Developer", o: "Remote — Client Delivery", tag: "Freelance",
             l: [
               "Built the Noor Spare Parts bilingual corporate showcase website end-to-end in Laravel with contact and WhatsApp channels (noorspareparts.com).",
-              "Built the Shnaba Surveying responsive landing page using HTML, CSS, JavaScript, and Bootstrap (shnabasurveying.com)."
+              "Built the Shnaba Surveying responsive landing page using HTML, CSS, JavaScript, and Bootstrap (shnabasurveying.com).",
+              "Built Jewel Homes (مساكن جويل) end-to-end in Laravel with an admin dashboard for managing housing units, services, photos, and FAQs (sakanjewel.com)."
             ]
           },
           {
@@ -2858,7 +2916,8 @@
             c: "sa", d: "يونيو 2025 — ديسمبر 2025", h: "مطور ويب مستقل (Freelance)", o: "عن بُعد — مشاريع عملاء", tag: "عمل حر",
             l: [
               "تطوير موقع شركة نور لقطع الغيار والمولدات ثنائي اللغة بالكامل بـ Laravel مع قنوات واتساب (noorspareparts.com).",
-              "تطوير صفحة الهبوط لشركة شنابة للأعمال المساحية باستخدام HTML وCSS وJavaScript وBootstrap (shnabasurveying.com)."
+              "تطوير صفحة الهبوط لشركة شنابة للأعمال المساحية باستخدام HTML وCSS وJavaScript وBootstrap (shnabasurveying.com).",
+              "تطوير موقع «مساكن جويل» (Jewel Homes) بالكامل بـ Laravel مع لوحة تحكم إدارية لإدارة الوحدات السكنية والخدمات والصور والأسئلة الشائعة (sakanjewel.com)."
             ]
           },
           {
